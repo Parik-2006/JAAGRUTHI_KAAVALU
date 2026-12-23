@@ -12,6 +12,12 @@ An ESP32 node reads two MQ gas sensors, a DHT22 temperature and humidity sensor 
 
 > Academic prototype, not a certified gas safety device. MQ values are raw 12-bit ADC counts, not ppm or LPG concentration. The thresholds are demonstration values, not validated safety limits. The gas valve is simulated.
 
+<div align="center">
+
+<img src="images/setup-laptop-butane.png" alt="Bench setup for the gas test sessions" width="700">
+
+</div>
+
 ---
 
 <div align="center">
@@ -87,35 +93,6 @@ For example, an MQ-2 baseline of 1602 gives a threshold of 2082.
 - A reading at 4090 or above counts as abnormal. A reading of 5 or below, a value unchanged for 12 samples, or a missing reading is a fault. Faults neither count toward a warning nor reset the streak.
 
 The same rules are in the firmware and the web app. `npm run test:fw` checks that they match.
-
----
-
-<div align="center">
-
-<h2><b>Test setup and data</b></h2>
-
-</div>
-
-<div align="center">
-
-<img src="images/setup-laptop-butane.png" alt="Bench setup for the gas test sessions" width="700">
-
-<i><b>Bench setup</b> for the gas test sessions: laptop serial monitor, breadboards and a butane can.</i>
-
-</div>
-
-686 samples across six sessions and seven CSV files in `data/clean/`. The extra file S3e holds 15 duplicate event rows and is not counted.
-
-| Session | Source | Samples | Notes |
-|---|---|---|---|
-| S1 | Normal_Air | 164 | Clean-air baseline. S1 to S3 form one run at 2.5 s intervals. |
-| S2 | Lighter_Experiment | 123 | Lighter gas exposure. |
-| S3 | IR_Hand | 168 | Hand IR detection. |
-| S4 | Lighter_Experiment_2 | 44 | No timestamps. |
-| S5 | live_readings | 91 | Live run, two warning episodes. |
-| S6 | butane_test | 96 | Butane test, three warning episodes. |
-
-Pearson correlation between MQ-6 and MQ-2 ranges from 0.44 (S4) to 0.99 (S6).
 
 ---
 
