@@ -48,31 +48,6 @@ An ESP32 node reads two MQ gas sensors, a DHT22 temperature and humidity sensor 
 
 <div align="center">
 
-<h2><b>Hardware</b></h2>
-
-</div>
-
-Pin assignments are taken from `firmware/jagruthi_kaavalu/jagruthi_kaavalu.ino`.
-
-| Component | ESP32 pin | Notes |
-|---|---|---|
-| MQ-6 analog output | GPIO34 (ADC1) | Raw 12-bit ADC counts |
-| MQ-2 analog output | GPIO35 (ADC1) | Raw 12-bit ADC counts |
-| DHT22 data | GPIO27 | Temperature and humidity |
-| IR sensor | GPIO14 | Hand detection |
-| Buzzer | GPIO25 | Sounds during a warning |
-| Red LED | GPIO33 | Lit during a warning |
-| Green LED | GPIO23 | Status indicator |
-| Blue LED | GPIO19 | Blinks on IR detection |
-| Relay (JQC3F-05VDC-C) | GPIO26 | Drives the gas valve circuit |
-| Reset button | GPIO32 | Input |
-
-The valve is a 12 V, 1 A normally closed solenoid. Its wiring and the relay switching have not been validated on hardware.
-
----
-
-<div align="center">
-
 <h2><b>Prototype gallery</b></h2>
 
 <table>
@@ -173,9 +148,12 @@ Pearson correlation between MQ-6 and MQ-2 ranges from 0.44 (S4) to 0.99 (S6).
 
 <div align="center">
 
-<h2><b>Team 88</b></h2>
+<h2><b>Team Jaagruthi Kaavalu</b></h2>
 
-**Parikshith** (1RV25CS416) · **Pranav Kumar M** (1RV24CS196) · **Vivek** (1RV24CY061) · **Nandish K L** (1RV25CI407)
+**Parikshith** (1RV25CS416)<br>
+**Pranav Kumar M** (1RV24CS196)<br>
+**Vivek** (1RV24CY061)<br>
+**Nandish K L** (1RV25CI407)
 
 Guide: **Prof. Nithyashree G D**
 
