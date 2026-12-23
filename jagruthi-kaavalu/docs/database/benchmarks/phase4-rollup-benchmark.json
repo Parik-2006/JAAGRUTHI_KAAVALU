@@ -1,0 +1,240 @@
+{
+  "host": {
+    "cpu": "13th Gen Intel(R) Core(TM) i5-1345U",
+    "cores": 12,
+    "memGiB": 15.6,
+    "freeGiB": 3.4,
+    "os": "win32 10.0.26300",
+    "node": "v24.20.0"
+  },
+  "seedChunkMs": {
+    "median": 5382.9883,
+    "rowsPerChunk": 34560
+  },
+  "dataset": {
+    "readings": 1733760,
+    "households": 14,
+    "devices": 15,
+    "dirty_hours": 2093,
+    "days": 30,
+    "scenarioC": {
+      "rate_s": 2.5,
+      "readings": 1036800
+    },
+    "scenarioB": {
+      "rate_s": 10,
+      "readings": 259200
+    }
+  },
+  "seedSeconds": 286,
+  "postgres": "PostgreSQL 16.16",
+  "worker": {
+    "processed": 2083,
+    "upserted": 2083,
+    "emptied": 0,
+    "skippedPurged": 0,
+    "batches": 5,
+    "windowMarks": 0,
+    "ms": 15355
+  },
+  "backfill": {
+    "hours": 731,
+    "windows": 30,
+    "complete": true,
+    "ms": 80036
+  },
+  "validation": {
+    "checked": 2000,
+    "mismatched": 0
+  },
+  "equivalent": {
+    "A 24h": true,
+    "B 24h": true,
+    "B 7d": true,
+    "B 30d": true,
+    "C 24h": true,
+    "C 7d": true,
+    "C 30d": true
+  },
+  "responseBytes": {
+    "C 30d": 12611,
+    "aggregation": {
+      "series": {
+        "mode": "hybrid",
+        "rolledHours": 719,
+        "rawHours": 2,
+        "pendingHours": 0,
+        "backfillComplete": true
+      },
+      "coverage": {
+        "mode": "hybrid",
+        "rolledHours": 719,
+        "rawHours": 2,
+        "pendingHours": 0,
+        "backfillComplete": true
+      }
+    }
+  },
+  "timings": {
+    "raw A 24h": {
+      "first": 823,
+      "median": 227.7,
+      "p95": 291.5,
+      "min": 211.6,
+      "max": 291.5,
+      "runs": 9
+    },
+    "raw B 24h": {
+      "first": 84.7,
+      "median": 72.4,
+      "p95": 82.6,
+      "min": 65,
+      "max": 82.6,
+      "runs": 9
+    },
+    "raw B 7d": {
+      "first": 452.2,
+      "median": 442.9,
+      "p95": 482.5,
+      "min": 408.5,
+      "max": 482.5,
+      "runs": 9
+    },
+    "raw B 30d": {
+      "first": 1987,
+      "median": 1710.8,
+      "p95": 1806.3,
+      "min": 1692.3,
+      "max": 1806.3,
+      "runs": 9
+    },
+    "raw C 24h": {
+      "first": 311.7,
+      "median": 217.5,
+      "p95": 228.4,
+      "min": 210.8,
+      "max": 228.4,
+      "runs": 9
+    },
+    "raw C 7d": {
+      "first": 1847.3,
+      "median": 1630.2,
+      "p95": 1795.1,
+      "min": 1568.3,
+      "max": 1795.1,
+      "runs": 9
+    },
+    "raw C 30d": {
+      "first": 8490.3,
+      "median": 8438,
+      "p95": 8618.2,
+      "min": 7988.4,
+      "max": 8618.2,
+      "runs": 5
+    },
+    "hybrid-unprocessed C 30d": {
+      "first": 11240.8,
+      "median": 11204.3,
+      "p95": 12082.9,
+      "min": 11142.9,
+      "max": 12082.9,
+      "runs": 3
+    },
+    "hybrid A 24h": {
+      "first": 547.3,
+      "median": 218.9,
+      "p95": 271.2,
+      "min": 209,
+      "max": 271.2,
+      "runs": 9
+    },
+    "hybrid B 24h": {
+      "first": 88.5,
+      "median": 75,
+      "p95": 104.4,
+      "min": 66.7,
+      "max": 104.4,
+      "runs": 9
+    },
+    "hybrid B 7d": {
+      "first": 92.8,
+      "median": 40.4,
+      "p95": 48.7,
+      "min": 30.3,
+      "max": 48.7,
+      "runs": 9
+    },
+    "hybrid B 30d": {
+      "first": 64.2,
+      "median": 59.5,
+      "p95": 165.1,
+      "min": 52.7,
+      "max": 165.1,
+      "runs": 9
+    },
+    "hybrid C 24h": {
+      "first": 249,
+      "median": 232,
+      "p95": 277.2,
+      "min": 204.3,
+      "max": 277.2,
+      "runs": 9
+    },
+    "hybrid C 7d": {
+      "first": 52,
+      "median": 49.9,
+      "p95": 71.2,
+      "min": 41.1,
+      "max": 71.2,
+      "runs": 9
+    },
+    "hybrid C 30d": {
+      "first": 63.8,
+      "median": 67.8,
+      "p95": 84.1,
+      "min": 54.7,
+      "max": 84.1,
+      "runs": 9
+    },
+    "D 7d (8 households, median of medians)": {
+      "raw": 384.2,
+      "hybrid": 32.6
+    }
+  },
+  "ingestion": {
+    "triggerOn": {
+      "median": 4.5,
+      "p95": 7.1,
+      "min": 2.8,
+      "max": 8.2,
+      "runs": 300
+    },
+    "triggerOff": {
+      "median": 4.7,
+      "p95": 6.7,
+      "min": 3,
+      "max": 10.9,
+      "runs": 300
+    },
+    "triggerOnAgain": {
+      "median": 4.7,
+      "p95": 6.9,
+      "min": 2.9,
+      "max": 13.5,
+      "runs": 300
+    }
+  },
+  "storage": {
+    "rawBytes": 548634624,
+    "hourlyBytes": 1236992,
+    "dirtyBytes": 876544,
+    "rawRows": 1734690,
+    "hourlyRows": 2803,
+    "dbBytes": 561880087,
+    "hourlyPctOfRaw": 0.23
+  },
+  "plans": {
+    "rollupFetch": "Bitmap Heap Scan on sensor_hourly  (cost=15.11..103.20 rows=185 width=187) (actual time=0.351..0.752 rows=719 loops=1)\n  Recheck Cond: ((device_id = '63ba79bb-b8bf-4e3a-b1c0-392e91811e0c'::uuid) AND (household_id = '657122d3-b99a-466d-9a65-c20a7e184f00'::uuid) AND (hour_start >= (now() - '30 days'::interval)) AND (hour_start < now()))\n  Heap Blocks: exact=62\n  Buffers: shared hit=62 read=8\n  ->  Bitmap Index Scan on sensor_hourly_pkey  (cost=0.00..15.06 rows=185 width=0) (actual time=0.324..0.325 rows=719 loops=1)\n        Index Cond: ((device_id = '63ba79bb-b8bf-4e3a-b1c0-392e91811e0c'::uuid) AND (household_id = '657122d3-b99a-466d-9a65-c20a7e184f00'::uuid) AND (hour_start >= (now() - '30 days'::interval)) AND (hour_start < now()))\n        Buffers: shared read=8\nPlanning:\n  Buffers: shared hit=93 read=7 dirtied=2\nPlanning Time: 1.682 ms\nExecution Time: 0.930 ms",
+    "rawEdgeHour": "Function Scan on sensor_hour_summaries  (cost=0.26..10.26 rows=1000 width=325) (actual time=21.302..21.305 rows=1 loops=1)\n  Buffers: shared hit=597 read=29\nPlanning Time: 0.101 ms\nExecution Time: 21.595 ms"
+  }
+}

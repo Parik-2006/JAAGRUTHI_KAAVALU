@@ -1,0 +1,101 @@
+{
+  "generatedAt": "2026-12-08T18:48:44.179Z",
+  "label": "Phase 5.1 final",
+  "commit": "8101b52",
+  "node": "v24.20.0",
+  "cpu": "13th Gen Intel(R) Core(TM) i5-1345U",
+  "cores": 12,
+  "memoryGb": 17,
+  "mode": "production build (next start), shared tenancy mode, jk_e2e, 1 synthetic household, 201 incidents (200 resolved + 1 active)",
+  "unit": "milliseconds, wall-clock from the test process (same machine)",
+  "requestsPerEndpoint": 60,
+  "api": {
+    "GET /api/household/status (4 s poll)": {
+      "n": 60,
+      "median": 32.8,
+      "p95": 48.1,
+      "min": 21.3,
+      "max": 55.4
+    },
+    "GET /api/household/alerts (limit 40)": {
+      "n": 60,
+      "median": 50.6,
+      "p95": 65,
+      "min": 30.4,
+      "max": 85.6
+    },
+    "GET /api/household/alerts?limit=200": {
+      "n": 60,
+      "median": 54.8,
+      "p95": 70.1,
+      "min": 38.4,
+      "max": 84.4
+    },
+    "GET /api/household/readiness": {
+      "n": 60,
+      "median": 35.6,
+      "p95": 48.5,
+      "min": 24.9,
+      "max": 61.2
+    },
+    "GET /api/alerts/[id] (detail + timeline)": {
+      "n": 60,
+      "median": 31.1,
+      "p95": 51.9,
+      "min": 19,
+      "max": 84.7
+    }
+  },
+  "pages": {
+    "/app (navigation to load event)": {
+      "n": 12,
+      "median": 513.7,
+      "p95": 954.6,
+      "min": 371.2,
+      "max": 954.6
+    },
+    "/app/alerts (navigation to load event)": {
+      "n": 12,
+      "median": 830.6,
+      "p95": 960.6,
+      "min": 588.8,
+      "max": 960.6
+    },
+    "/app/alerts/d143ac8f-9d62-4060-8f5a-ee4183ceadd6 (navigation to load event)": {
+      "n": 12,
+      "median": 436.2,
+      "p95": 570.5,
+      "min": 286.2,
+      "max": 570.5
+    },
+    "/app/history?range=month (navigation to load event)": {
+      "n": 12,
+      "median": 1081.4,
+      "p95": 1335.5,
+      "min": 798.8,
+      "max": 1335.5
+    },
+    "/app/help (navigation to load event)": {
+      "n": 12,
+      "median": 485.1,
+      "p95": 585.7,
+      "min": 309.9,
+      "max": 585.7
+    },
+    "/app/practice (navigation to load event)": {
+      "n": 12,
+      "median": 375,
+      "p95": 501.9,
+      "min": 301.4,
+      "max": 501.9
+    },
+    "/app/profile (navigation to load event)": {
+      "n": 12,
+      "median": 374.4,
+      "p95": 546.7,
+      "min": 158.3,
+      "max": 546.7
+    }
+  },
+  "pollRequestsPerPhonePerHour": 900
+}

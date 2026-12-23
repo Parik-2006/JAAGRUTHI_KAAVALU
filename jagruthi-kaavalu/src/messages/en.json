@@ -1,0 +1,2986 @@
+{
+  "meta": {
+    "name": "Jagruthi Kaavalu",
+    "nameKn": "ಜಾಗೃತಿ ಕಾವಲು",
+    "tagline": "One Home. One Safety System. One Connected Family.",
+    "prototype": "Academic prototype. Not a certified gas safety device."
+  },
+  "common": {
+    "loading": "Loading…",
+    "save": "Save",
+    "saved": "Saved",
+    "cancel": "Cancel",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "continue": "Continue",
+    "confirm": "Confirm",
+    "retry": "Try again",
+    "language": "Language",
+    "email": "Email address",
+    "password": "Password",
+    "name": "Your name",
+    "yes": "Yes",
+    "no": "No",
+    "simulation": "Simulation",
+    "practice": "Practice",
+    "virtual": "Virtual device",
+    "updatedAgo": "Updated {time}",
+    "never": "Never",
+    "unknown": "Unknown",
+    "notAvailable": "Not available",
+    "emptyTitle": "Nothing here yet",
+    "errorTitle": "Something went wrong",
+    "errorBody": "Please try again. If this keeps happening, contact your household administrator.",
+    "offlineBanner": "You are offline. Showing the last information this phone received.",
+    "copy": "Copy",
+    "copied": "Copied",
+    "help": "Help",
+    "showTour": "Show me around",
+    "from": "From",
+    "to": "To",
+    "apply": "Apply",
+    "all": "All",
+    "you": "You",
+    "skipToContent": "Skip to main content",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "mainNav": "Main navigation",
+    "viewAll": "View all",
+    "copyFailed": "Could not copy",
+    "notFoundTitle": "Page not found",
+    "notFoundBody": "This page does not exist, or you do not have access to it.",
+    "goHome": "Go to the home page"
+  },
+  "lang": {
+    "en": "English",
+    "kn": "ಕನ್ನಡ",
+    "hi": "हिन्दी"
+  },
+  "welcome": {
+    "title": "Kitchen gas safety for the whole family",
+    "body": "Jagruthi Kaavalu watches for possible LPG leaks, warns everyone in your home, and helps shut off the gas supply.",
+    "getStarted": "Get started",
+    "login": "I already have an account",
+    "chooseLanguage": "Choose your language",
+    "f1": "Watches for possible LPG leaks in your kitchen",
+    "f2": "Warns everyone in your family at the same time",
+    "f3": "Lets you request a gas shut-off from your phone"
+  },
+  "auth": {
+    "loginTitle": "Welcome back",
+    "registerTitle": "Create your account",
+    "login": "Log in",
+    "register": "Create account",
+    "google": "Continue with Google",
+    "googleUnavailable": "Google sign-in is available when the app is connected to Supabase Auth.",
+    "or": "or",
+    "forgot": "Forgot password?",
+    "noAccount": "New here?",
+    "haveAccount": "Already registered?",
+    "passwordHint": "At least 8 characters, with a letter and a number.",
+    "logout": "Log out",
+    "chooseTitle": "How would you like to start?",
+    "newHousehold": "Register a new household",
+    "newHouseholdBody": "You will be the household administrator and set up the device.",
+    "joinHousehold": "Join an existing household",
+    "joinHouseholdBody": "Ask your household administrator for an invitation. Open the link they send you, then sign in.",
+    "checkEmailTitle": "Check your email",
+    "checkEmailBody": "We sent a verification link to {email}. Open it to continue.",
+    "localMailboxNote": "Local demo mode: emails are delivered to the local mailbox instead of the internet.",
+    "openMailbox": "Open local mailbox",
+    "resend": "Send the link again",
+    "resent": "A new link is on its way.",
+    "verifyTitle": "Verifying your email",
+    "verified": "Your email is verified.",
+    "verifyFailed": "This link is invalid or has expired.",
+    "notVerifiedTitle": "Please verify your email",
+    "notVerifiedBody": "Household setup and invitations need a verified email address.",
+    "forgotTitle": "Reset your password",
+    "forgotBody": "Enter your email. If an account exists, we will send a reset link.",
+    "sendReset": "Send reset link",
+    "resetSent": "If an account exists for that email, a reset link has been sent.",
+    "resetTitle": "Choose a new password",
+    "resetDone": "Password updated. Please log in.",
+    "newPassword": "New password",
+    "loginSubtitle": "Sign in to see your home's safety status.",
+    "registerSubtitle": "It takes a minute. You will set up your household next.",
+    "pwRules": "Your password needs",
+    "pwLength": "At least 8 characters",
+    "pwLetter": "At least one letter",
+    "pwNumber": "At least one number",
+    "checkEmailBodyLocal": "The verification link for {email} is waiting in the local mailbox on this computer. No email was sent over the internet.",
+    "verifyingBody": "This only takes a moment."
+  },
+  "errors": {
+    "INVALID_CREDENTIALS": "Email or password is incorrect.",
+    "ACCOUNT_LOCKED": "Too many attempts. Please wait 15 minutes and try again.",
+    "RATE_LIMITED": "Too many attempts. Please wait a little and try again.",
+    "EMAIL_NOT_VERIFIED": "Please verify your email first.",
+    "HOUSEHOLD_FULL": "This household already has the maximum of four people (including pending invitations).",
+    "DUPLICATE_INVITATION": "An invitation is already pending for this email.",
+    "ALREADY_MEMBER": "This person is already in your household.",
+    "ALREADY_IN_HOUSEHOLD": "This account already belongs to a household.",
+    "INVITATION_NOT_FOUND": "This invitation link is not valid.",
+    "INVITATION_NOT_PENDING": "This invitation has already been used or cancelled.",
+    "INVITATION_EXPIRED": "This invitation has expired. Ask for a new one.",
+    "INVITATION_EMAIL_MISMATCH": "This invitation was sent to a different email address. Sign in with that email.",
+    "TRANSFER_REQUIRED": "Make another member the administrator before you leave.",
+    "PAIRING_CODE_INVALID": "That code is not valid or has expired.",
+    "DEVICE_ALREADY_PAIRED": "This device is already registered to a household.",
+    "HOUSEHOLD_HAS_DEVICE": "Your household already has a device of this type.",
+    "FORBIDDEN": "You do not have permission to do that.",
+    "DATABASE_UPGRADE_REQUIRED": "The app database needs an upgrade before this can work. Ask the person who runs this installation to apply the database migrations.",
+    "NOT_AUTHENTICATED": "Please log in again.",
+    "VALIDATION_FAILED": "Please check the highlighted fields.",
+    "NETWORK": "Could not reach the server. Check your connection.",
+    "INTERNAL_ERROR": "Something went wrong on our side.",
+    "TOKEN_INVALID": "This link is invalid or has expired.",
+    "SIMULATION_ISOLATION": "Simulation can only run on a virtual device.",
+    "default": "Something went wrong. Please try again.",
+    "emailInvalid": "Enter a valid email address.",
+    "passwordWeak": "Use at least 8 characters with a letter and a number.",
+    "nameRequired": "Enter a name (2 to 60 characters).",
+    "HOUSEHOLD_ARCHIVED": "This household is no longer active.",
+    "TRANSFER_PENDING": "A request to change the administrator is already waiting.",
+    "TRANSFER_NOT_PENDING": "This request is no longer open.",
+    "TRANSFER_EXPIRED": "This request has expired.",
+    "REAUTH_REQUIRED": "Please confirm your password to continue.",
+    "PASSWORD_UNCHANGED": "The new password must be different from the current one.",
+    "MEMBER_NOT_FOUND": "That person is not a member of this household.",
+    "ADMIN_CANNOT_REMOVE_SELF": "You cannot remove yourself. Transfer administration first, then leave.",
+    "NOT_FOUND": "Not found.",
+    "CONFLICT": "This was changed by someone else. Please refresh and try again.",
+    "CSRF_REJECTED": "This request was blocked for your safety. Please reload the page.",
+    "PAYLOAD_TOO_LARGE": "That was too much data to send.",
+    "NOT_IN_HOUSEHOLD": "You are not part of a household."
+  },
+  "onboarding": {
+    "householdTitle": "Name your household",
+    "householdHint": "For example: Rao family, Jayanagar",
+    "create": "Create household",
+    "deviceTitle": "Connect your gas sensor",
+    "deviceBody": "Enter the 8-character pairing code shown by your Jagruthi Kaavalu device, or scan its QR code.",
+    "pairingCode": "Pairing code",
+    "pair": "Connect device",
+    "paired": "Device connected.",
+    "virtualTitle": "No device yet?",
+    "virtualBody": "Use a clearly labelled virtual device to explore the app. It never controls real gas.",
+    "useVirtual": "Use a virtual device",
+    "skip": "Do this later",
+    "inviteTitle": "Invite your family",
+    "inviteBody": "Up to three more people can join. Each person gets their own login.",
+    "finish": "Go to my home",
+    "step": "Step {n} of {total}",
+    "stepHousehold": "Household",
+    "stepDevice": "Device",
+    "stepFamily": "Family",
+    "householdBody": "This name is shown to everyone in your family. You can change it later.",
+    "physicalTitle": "I have a Jagruthi Kaavalu device",
+    "physicalTag": "Real gas sensor",
+    "practiceTag": "Practice only",
+    "virtualNote": "A virtual device does not protect your home.",
+    "householdDone": "Household created"
+  },
+  "nav": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "alerts": "Alerts",
+    "history": "History",
+    "help": "Safety & Help",
+    "profile": "Profile",
+    "manage": "Manage household",
+    "system": "Engineering console",
+    "familyView": "Family view"
+  },
+  "home": {
+    "deviceConnection": "Device",
+    "lastUpdated": "Last updated",
+    "gasSupply": "Gas supply",
+    "temperature": "Temperature",
+    "humidity": "Humidity",
+    "latestAlert": "Latest important alert",
+    "noAlerts": "No recent alerts",
+    "shutOff": "Shut off gas",
+    "shutOffHint": "Sends a shut-off request to your device.",
+    "online": "Connected",
+    "offline": "Not connected",
+    "virtualBadge": "Virtual device: practice only",
+    "secondary": "Room conditions",
+    "startPractice": "Start a practice run",
+    "noDeviceCta": "Connect a device",
+    "safetyStatus": "Safety status",
+    "noAlertsBody": "When your device reports something unusual, it will appear here.",
+    "physicalDevice": "Gas sensor",
+    "emergencyLabel": "Emergency"
+  },
+  "status": {
+    "no_device": {
+      "title": "No device connected",
+      "body": "Connect a Jagruthi Kaavalu device to start monitoring."
+    },
+    "unavailable": {
+      "title": "Monitoring unavailable",
+      "body": "The device is not sending usable readings right now."
+    },
+    "offline": {
+      "title": "Device offline",
+      "body": "We have not heard from the device recently. It may still be protecting locally, but this app cannot confirm it."
+    },
+    "warming_up": {
+      "title": "Sensors warming up",
+      "body": "Gas sensors need a few minutes after power-on before readings are reliable."
+    },
+    "sensor_fault": {
+      "title": "Sensor problem",
+      "body": "A sensor is giving invalid readings. Ask your administrator to check the device."
+    },
+    "no_warning": {
+      "title": "Monitoring active",
+      "body": "No warning reported. The sensors are experimental and cannot guarantee safety."
+    },
+    "possible_leak": {
+      "title": "Possible gas leak",
+      "body": "The sensor reported unusual readings. Act now: follow the safety steps."
+    },
+    "shutoff_requested": {
+      "title": "Shut-off requested",
+      "body": "Waiting for the device to confirm."
+    },
+    "shutoff_executed": {
+      "title": "Shut-off command executed",
+      "body": "Simulation: the virtual valve closed."
+    },
+    "isolation_unverified": {
+      "title": "Shut-off command executed",
+      "body": "Physical isolation not verified. Check that the cylinder regulator is off."
+    },
+    "practice": {
+      "title": "Practice mode",
+      "body": "The virtual device is running a practice. Its readings are simulated, not your real gas supply."
+    },
+    "browser_offline": {
+      "title": "This phone is offline",
+      "body": "The app cannot refresh, so it cannot tell you the current monitoring status. Leave first if you smell gas."
+    },
+    "server_unavailable": {
+      "title": "Cannot reach the service",
+      "body": "This phone cannot get current information. The status shown earlier may be out of date."
+    },
+    "tenant_unavailable": {
+      "title": "Household data temporarily unavailable",
+      "body": "Your household's data cannot be read right now. Monitoring status is unknown from this phone."
+    },
+    "session_expired": {
+      "title": "Signed out",
+      "body": "Sign in again to see your household's monitoring status."
+    },
+    "access_revoked": {
+      "title": "No access to this household",
+      "body": "You are no longer a member of this household, so its status is not shown."
+    }
+  },
+  "gas": {
+    "open": "Supply on (as reported)",
+    "closed": "Shut off (as reported)",
+    "unknown": "Unknown",
+    "simulated": "Simulated valve",
+    "notInstalled": "Valve control not yet installed",
+    "noReport": "No report yet",
+    "noReportBody": "The device has not reported the valve state yet.",
+    "stale": "Last report, may be out of date"
+  },
+  "alerts": {
+    "title": "Alerts",
+    "active": "Active",
+    "previous": "Earlier",
+    "none": "No active alerts.",
+    "nonePrevious": "No earlier alerts.",
+    "acknowledge": "I have seen this",
+    "acknowledged": "Seen by you",
+    "acknowledgedBy": "Seen by {count} people",
+    "ackNote": "Marking as seen does not stop protection.",
+    "commandStatus": "Shut-off status",
+    "started": "Started",
+    "resolved": "Ended",
+    "simulationBadge": "Simulation",
+    "testBadge": "Device test mode",
+    "noneBody": "When your device reports something unusual, it will appear here."
+  },
+  "alertType": {
+    "POSSIBLE_LEAK": "Possible gas leak",
+    "SENSOR_FAULT": "Sensor problem",
+    "DEVICE_OFFLINE": "Device offline",
+    "DHT_FAILURE": "Temperature sensor problem",
+    "POWER_FAILURE": "Device lost power"
+  },
+  "severity": {
+    "critical": "Urgent",
+    "warning": "Needs attention",
+    "info": "For information"
+  },
+  "commandStatus": {
+    "REQUESTED": "Requested",
+    "AUTHORIZED": "Approved",
+    "QUEUED": "Waiting for device",
+    "DELIVERED": "Received by device",
+    "EXECUTED": "Command executed",
+    "ACKNOWLEDGED": "Command executed",
+    "FAILED": "Shut-off failed",
+    "EXPIRED": "Request timed out",
+    "UNCONFIRMED": "Not confirmed by device"
+  },
+  "emergency": {
+    "title": "Possible gas leak",
+    "body": "Your Jagruthi Kaavalu device reported unusual gas sensor readings.",
+    "shutOff": "YES, SHUT OFF GAS",
+    "sending": "Sending…",
+    "requested": "Shut-off requested. Waiting for the device.",
+    "executedPhysical": "Shut-off command executed. Physical isolation not verified.",
+    "executedSim": "Simulation: virtual valve closed.",
+    "failed": "The device could not confirm the shut-off. Close the cylinder regulator by hand if it is safe.",
+    "steps": "Do this now",
+    "s1": "Do not switch lights, fans or any appliance on or off.",
+    "s2": "Put out all flames, including pooja lamps. No matches or lighters.",
+    "s3": "Close the cylinder regulator knob if you can reach it safely.",
+    "s4": "Open doors and windows.",
+    "s5": "Leave the area. Call for help only after you are outside.",
+    "s6": "Call your LPG distributor's emergency number: 1906.",
+    "acknowledge": "I have seen this",
+    "viewAlerts": "All alerts",
+    "time": "Reported",
+    "connection": "Device connection"
+  },
+  "history": {
+    "title": "History",
+    "filterAll": "All",
+    "today": "Today",
+    "week": "Last 7 days",
+    "month": "Last 30 days",
+    "empty": "No events in this period.",
+    "kind": {
+      "alert": "{type} reported",
+      "alert_resolved": "{type} ended",
+      "command": "Shut-off: {status}",
+      "acknowledgement": "Alert seen: {type}",
+      "response": "Family response: {status}"
+    },
+    "count": "{count, plural, one {# event} other {# events}}",
+    "emptyBody": "Try a longer period, or check back after your device reports something."
+  },
+  "help": {
+    "title": "Safety & Help",
+    "leakTitle": "If you suspect a gas leak",
+    "leakSteps": [
+      "Stay calm. Do not switch lights, fans, exhaust fans or any appliance on or off, and do not plug or unplug anything.",
+      "Put out every flame, including pooja lamps and incense sticks. Do not light matches or lighters.",
+      "Close the burner knobs and turn the cylinder regulator knob to OFF if you can reach it safely. Fit the safety cap on the cylinder valve.",
+      "Open all doors and windows. Do not use a fan to clear the gas. LPG is heavier than air and collects near the floor.",
+      "Move everyone, including children and pets, outside.",
+      "Use your phone only after you are outside and away from the smell.",
+      "Call the LPG emergency helpline 1906 (24x7, all oil companies) or your distributor. Go back inside only after it has been checked."
+    ],
+    "contactsTitle": "Emergency numbers",
+    "lpg": "LPG emergency (IndianOil, Bharat Gas, HP Gas)",
+    "fire": "Fire",
+    "ambulance": "Ambulance",
+    "emergency": "All emergencies",
+    "howTitle": "How the device works",
+    "how": "Two gas sensors (MQ-6 and MQ-2) are checked every 2.5 seconds. If either stays unusually high for three readings in a row, the device warns locally and tells this app. It keeps working even without internet.",
+    "valveTitle": "What the gas supply status means",
+    "valve": "\"Supply on\" and \"Shut off\" are what the device reports. The current prototype has no sensor that confirms the valve's actual position, so always check the cylinder regulator yourself.",
+    "offlineTitle": "Why does it say offline?",
+    "offline": "The device sends readings to the internet every few seconds. If Wi-Fi or power is lost, the app shows Offline. The device's own alarm and shut-off logic does not need the internet.",
+    "shutoffTitle": "Using the emergency shut-off",
+    "shutoff": "Press \"Shut off gas\" on the alert screen. Any family member can do it, and pressing it more than once is safe. The gas cannot be turned back on from the app: someone must inspect and restore it at the device.",
+    "faqTitle": "Questions",
+    "faq": [
+      {
+        "q": "Is my home safe when it says Monitoring active?",
+        "a": "It means no warning was reported. The sensors are experimental and are not certified, so keep following normal LPG safety habits."
+      },
+      {
+        "q": "Does the device know if someone is home?",
+        "a": "No. The proximity sensor only notices objects in front of it. Protection is always on."
+      },
+      {
+        "q": "What is a virtual device?",
+        "a": "A pretend device used for practice and demonstrations. Its alerts are marked Simulation and it never controls real gas."
+      }
+    ],
+    "tutorialsTitle": "Tutorials",
+    "replay": "Replay the tour for this page",
+    "resetAll": "Reset all tutorials",
+    "resetDone": "Tutorials will show again.",
+    "practiceTitle": "Practice missions",
+    "disclaimer": "This is an engineering student prototype. It is not a certified gas safety system and must not replace a certified detector or safe LPG practices.",
+    "sourceNote": "Steps follow the consumer guidance of the Ministry of Petroleum and Natural Gas (PMUY) and the 1906 helpline launched by the public-sector oil companies.",
+    "learnTitle": "Learn how it works",
+    "call": "Call {number}"
+  },
+  "profile": {
+    "title": "Profile",
+    "household": "Household",
+    "role": "Role",
+    "roleAdmin": "Household administrator",
+    "roleMember": "Family member",
+    "notifications": "Notifications",
+    "pushEnable": "Allow alerts on this phone",
+    "pushOn": "Alerts are on for this phone",
+    "pushDenied": "Notifications are blocked. Allow them in your browser settings.",
+    "pushUnsupported": "This browser cannot show push alerts. Keep the app open, or add it to your home screen.",
+    "pushUnconfigured": "Push alerts are not configured on this server.",
+    "pushTest": "Push alerts are delivered on a best-effort basis and may be delayed.",
+    "account": "Account",
+    "largeText": "Larger text and buttons",
+    "leave": "Leave household",
+    "leaveConfirm": "You will lose access to this household's alerts.",
+    "install": "Install the app",
+    "installHint": "Use your browser menu: Add to Home screen.",
+    "preferences": "Preferences",
+    "manageBody": "Family members, device and household settings.",
+    "security": "Security",
+    "changePassword": "Change password",
+    "currentPassword": "Current password",
+    "passwordChanged": "Password changed. Your other devices have been signed out.",
+    "otherSessions": "{count, plural, =0 {Not signed in on any other device} one {Signed in on # other device} other {Signed in on # other devices}}",
+    "signOutOthers": "Sign out other devices",
+    "signedOutOthers": "{count, plural, =0 {No other devices to sign out} one {Signed out # device} other {Signed out # devices}}",
+    "leaveNote": "Leaving removes your access to this household. Your account stays, and you can join another household by invitation."
+  },
+  "manage": {
+    "title": "Manage household",
+    "overview": "Overview",
+    "family": "Family",
+    "device": "Device",
+    "analytics": "Analytics",
+    "activity": "Activity",
+    "monitoring": "Monitoring",
+    "activeAlerts": "Active alerts",
+    "members": "People",
+    "notificationsSent": "Alerts delivered (7 days)",
+    "householdTitle": "Household",
+    "rename": "Rename",
+    "renameTitle": "Rename household",
+    "renamed": "Household renamed",
+    "yourRole": "You are the administrator",
+    "created": "Created {date}",
+    "recentActivity": "Recent security activity",
+    "noActivity": "No activity yet.",
+    "manageFamily": "Manage family",
+    "reports": "Reports"
+  },
+  "family": {
+    "capacity": "{used} of 4 places used",
+    "admin": "Administrator",
+    "member": "Member",
+    "pending": "Invitation pending",
+    "expires": "Expires {time}",
+    "invite": "Invite a family member",
+    "inviteEmail": "Their email address",
+    "send": "Send invitation",
+    "revoke": "Cancel invitation",
+    "remove": "Remove",
+    "removeConfirm": "Remove {name}? They will lose access immediately.",
+    "transfer": "Make administrator",
+    "transferConfirm": "Make {name} the administrator? You will become a regular member.",
+    "inviteCreated": "Invitation created",
+    "shareLink": "Share this link with them. It works only for {email} and expires in 72 hours.",
+    "emailNotSent": "Email delivery is not configured, so share the link yourself (WhatsApp, SMS).",
+    "emailLocal": "Local demo: the email is in the local mailbox.",
+    "full": "All places are used. Remove a member or cancel an invitation to invite someone else.",
+    "you": "(you)",
+    "linkLabel": "Invitation link",
+    "seatsTitle": "Family seats",
+    "seatsSummary": "{used} of {total} seats in use",
+    "seatsPending": "{count, plural, one {# invitation is holding a seat} other {# invitations are holding seats}}",
+    "seatsFree": "{count, plural, =0 {No free seats} one {# seat free} other {# seats free}}",
+    "seatUsed": "In use",
+    "seatHeld": "Invited",
+    "seatFree": "Free",
+    "adminManageOnly": "Manages the household without using a family seat",
+    "adminWithSeat": "Manages the household and uses a family seat",
+    "adminSeatToggle": "I am also one of the family members",
+    "adminSeatHelp": "On: you use one of the three family seats. Off: you manage the household as a fourth person, and three seats stay free for family.",
+    "membersTitle": "People in this household",
+    "joined": "Joined {date}",
+    "actionsFor": "Actions for {name}",
+    "usesSeat": "Uses a family seat",
+    "invitationsTitle": "Invitations",
+    "statusPending": "Pending",
+    "statusExpired": "Expired",
+    "expired": "Expired {time}",
+    "resend": "Send a new link",
+    "resendDone": "New invitation link created. The previous link no longer works.",
+    "revokeConfirm": "Cancel the invitation for {email}? The link will stop working.",
+    "noInvitations": "No pending invitations.",
+    "removeNote": "Their account is not deleted. They can be invited again later.",
+    "transferPropose": "Ask {name} to become the administrator? Nothing changes until they accept. Then you become a family member using one seat, and they take over management.",
+    "transferPending": "{name} has been asked to become the administrator. Waiting for their answer ({time}).",
+    "transferCancel": "Withdraw request",
+    "transferSent": "Request sent. {name} will see it on their Home screen.",
+    "reauthTitle": "Confirm it's you",
+    "reauthBody": "Enter your password to continue. This is required before changing the administrator.",
+    "reauthConfirm": "Confirm"
+  },
+  "device": {
+    "name": "Device name",
+    "rename": "Rename",
+    "id": "Device ID",
+    "serial": "Serial",
+    "connection": "Connection",
+    "lastContact": "Last contact",
+    "firmware": "Firmware",
+    "health": "Health",
+    "healthGood": "Sensors reporting normally",
+    "healthFault": "Sensor problem",
+    "healthUnknown": "Not enough data",
+    "pairing": "Pairing",
+    "pairedOn": "Connected on {date}",
+    "replace": "Replace device",
+    "replaceConfirm": "Disconnect this device? It will stop reporting to your household until it is paired again.",
+    "addPhysical": "Connect a physical device",
+    "virtual": "Virtual device",
+    "addVirtual": "Add a virtual device",
+    "none": "No device connected yet.",
+    "valveNote": "Valve control on this device is in simulation mode until the relay and valve are installed and tested.",
+    "consent": "Allow the engineering team to use anonymised readings from our physical device for research sessions. No names, emails or household details are exported."
+  },
+  "analytics": {
+    "title": "Household analytics",
+    "range": "Period",
+    "hour": "Last hour",
+    "today": "Today",
+    "week": "Last 7 days",
+    "tempTitle": "Temperature",
+    "tempExplain": "Average room temperature near the device.",
+    "humTitle": "Humidity",
+    "humExplain": "Average relative humidity near the device.",
+    "warningsTitle": "Warnings per day",
+    "warningsExplain": "How often a possible-leak warning was reported.",
+    "availabilityTitle": "Device availability",
+    "availabilityExplain": "Share of the period in which the device was sending readings.",
+    "ackTitle": "Response to alerts",
+    "ackExplain": "How quickly the first family member marked each alert as seen.",
+    "noData": "No readings in this period.",
+    "tableAlt": "Show as table",
+    "time": "Time",
+    "value": "Value",
+    "count": "Count",
+    "minutes": "minutes",
+    "notSeen": "Not seen",
+    "source": "Data from: {source}"
+  },
+  "practice": {
+    "title": "Practice",
+    "body": "Practice with the virtual device. Nothing here affects real gas.",
+    "missions": {
+      "normal_ambient": "Understand monitoring",
+      "user_acknowledges": "Spot a simulated warning",
+      "simulated_valve_closure": "Practise the shut-off",
+      "esp32_disconnected": "Understand offline status"
+    },
+    "start": "Start",
+    "running": "Practice running",
+    "stop": "Stop practice",
+    "done": "Practice complete",
+    "needsVirtual": "Ask your administrator to add a virtual device to practise."
+  },
+  "notify": {
+    "POSSIBLE_LEAK": {
+      "title": "Possible gas leak at home",
+      "body": "Open the app now and follow the safety steps."
+    },
+    "SENSOR_FAULT": {
+      "title": "Gas sensor problem",
+      "body": "A sensor reported invalid readings."
+    },
+    "DEVICE_OFFLINE": {
+      "title": "Gas sensor offline",
+      "body": "The device has stopped reporting."
+    },
+    "DHT_FAILURE": {
+      "title": "Room sensor problem",
+      "body": "Temperature and humidity are unavailable."
+    },
+    "POWER_FAILURE": {
+      "title": "Gas sensor lost power",
+      "body": "The valve is expected to close on power loss."
+    },
+    "simPrefix": "[Practice] ",
+    "TEST": {
+      "title": "Test notification",
+      "body": "This is a test from Jagruthi Kaavalu. No action is needed."
+    },
+    "POSSIBLE_LEAK_EXPERIMENTAL": {
+      "title": "Possible gas / smoke hazard (experimental detection)",
+      "body": "Sensor readings rose above the experimental levels. Not a confirmed leak or fire. Open the app and check safely."
+    }
+  },
+  "invite": {
+    "title": "You're invited",
+    "body": "Join {household} on Jagruthi Kaavalu.",
+    "for": "This invitation is for {email}.",
+    "accept": "Join household",
+    "loginFirst": "Log in or create an account with {email} to accept.",
+    "joined": "You have joined the household."
+  },
+  "sys": {
+    "title": "Engineering console",
+    "overview": "Overview",
+    "devices": "Devices",
+    "telemetry": "Live telemetry",
+    "analysis": "Sensor analysis",
+    "events": "Event analytics",
+    "lab": "Data collection",
+    "simulation": "Simulation lab",
+    "aiml": "AIML lab",
+    "security": "Security & audit",
+    "registered": "Registered devices",
+    "online": "Online",
+    "offlineCount": "Offline",
+    "activeWarnings": "Active warnings",
+    "telemetry24h": "Readings (24 h)",
+    "faults": "Sensor faults",
+    "notifDelivery": "Push delivery (7 days)",
+    "dbSize": "Database size",
+    "freeTier": "Free-tier budget",
+    "health": "System health",
+    "provision": "Provision a physical device",
+    "provisionName": "Device label",
+    "provisioned": "Device provisioned. Copy the secret now: it will not be shown again.",
+    "secret": "Device secret",
+    "pairingCode": "Pairing code (24 h)",
+    "rotate": "Rotate secret",
+    "household": "Household reference",
+    "heartbeat": "Last heartbeat",
+    "uptime": "Uptime",
+    "rssi": "Wi-Fi signal",
+    "interval": "Sampling interval",
+    "commErrors": "Comm errors",
+    "saturation": "ADC saturation (24 h)",
+    "validity": "Sensor validity",
+    "baseline": "Baseline",
+    "threshold": "Experimental threshold",
+    "selectDevice": "Select device",
+    "noDevices": "No devices yet.",
+    "adcNote": "Values are raw 12-bit ADC counts (0 to 4095), not gas concentration in PPM. Thresholds are experimental demonstration parameters.",
+    "deviation": "Deviation from baseline (%)",
+    "movingAvg": "Moving average",
+    "rateOfChange": "Rate of change (ADC/sample)",
+    "stdDev": "Rolling std. dev.",
+    "drift": "Baseline drift",
+    "envRelation": "MQ reading vs temperature",
+    "events7d": "Events (7 days)",
+    "warningDuration": "Avg warning duration",
+    "commandLatency": "Shut-off latency (request to ack)",
+    "notifFailures": "Notification failures",
+    "disconnections": "Disconnections",
+    "sessionStart": "Start session",
+    "sessionStop": "Stop session",
+    "sessionName": "Session name",
+    "annotations": "Notes",
+    "records": "Records",
+    "quality": "Data quality",
+    "exportCsv": "Export CSV",
+    "compare": "Compare",
+    "softwareSim": "Software leak simulation on device (serial 1)",
+    "keepHighRes": "Keep full resolution (exempt from retention)",
+    "labels": "Labels",
+    "addLabel": "Add label",
+    "supervise": "Supervise breadboard collection. Do not leave the prototype running unattended.",
+    "scenario": "Scenario",
+    "seed": "Seed",
+    "speed": "Speed",
+    "mode": "Mode",
+    "synthetic": "Synthetic",
+    "replay": "Recorded-data replay",
+    "physical": "Physical monitoring",
+    "start": "Start",
+    "pause": "Pause",
+    "resume": "Resume",
+    "stop": "Stop",
+    "reset": "Reset",
+    "custom": "Custom sensor input",
+    "applyCustom": "Apply",
+    "clearCustom": "Clear",
+    "timeline": "Event timeline",
+    "log": "Log",
+    "valve": "Virtual valve",
+    "countdown": "Local isolation in",
+    "buffered": "Buffered on device",
+    "link": "Link",
+    "replayUpload": "Load serial log (CSV: mq6,mq2,temperature,humidity,ir)",
+    "replayRows": "{n} rows loaded",
+    "labDevice": "Lab virtual device",
+    "datasetTitle": "Dataset",
+    "featuresTitle": "Features",
+    "modelsTitle": "Models",
+    "anomalies": "Anomaly scores",
+    "clusters": "Clusters",
+    "limitations": "Limitations",
+    "noModels": "No model results imported yet. Train locally with ml/train.py, then run npm run ml:import.",
+    "trainedOn": "Trained on",
+    "version": "Version",
+    "algorithm": "Algorithm",
+    "auditTitle": "Audit log",
+    "action": "Action",
+    "actor": "Actor",
+    "outcome": "Outcome",
+    "when": "When",
+    "rejectedOnly": "Rejected only",
+    "retention": "Run retention (30 days)",
+    "realOnly": "Real",
+    "simOnly": "Simulated",
+    "dataSource": "Data source"
+  },
+  "sim": {
+    "scenario": {
+      "normal_ambient": "Normal ambient readings",
+      "gradual_mq6": "Gradual MQ-6 increase",
+      "gradual_mq2": "Gradual MQ-2 increase",
+      "both_increase": "Both sensors increase",
+      "short_spike": "Short ADC spike",
+      "persistent_abnormal": "Persistent abnormal readings",
+      "stuck_sensor": "Sensor stuck at constant value",
+      "sensor_disconnected": "Sensor disconnected",
+      "adc_saturation": "ADC saturation",
+      "dht22_failure": "DHT22 read failure",
+      "ir_object": "IR object detected",
+      "esp32_disconnected": "ESP32 disconnected",
+      "network_failure": "Network failure",
+      "backend_unavailable": "Backend unavailable",
+      "notification_denied": "Notification permission denied",
+      "notification_failed": "Notification delivery failed",
+      "user_acknowledges": "User acknowledges warning",
+      "user_ignores": "User ignores warning",
+      "multiple_users_shutoff": "Multiple users request shut-off",
+      "simulated_valve_closure": "Simulated valve closure",
+      "simulated_valve_failure": "Simulated valve failure",
+      "power_failure": "Power failure",
+      "delayed_acknowledgement": "Delayed acknowledgement",
+      "duplicate_command": "Duplicate command",
+      "expired_command": "Expired command",
+      "replay": "Recorded-data replay"
+    },
+    "event": {
+      "warning_raised": "Experimental warning raised",
+      "warning_cleared": "Readings back to normal",
+      "countdown_started": "Local isolation countdown started",
+      "local_isolation": "Gas isolated locally by device",
+      "sensor_fault": "Sensor fault",
+      "sensor_fault_cleared": "Sensor fault cleared",
+      "dht_failure": "Temperature sensor failed",
+      "dht_recovered": "Temperature sensor recovered",
+      "adc_saturation": "ADC saturated",
+      "ir_detected": "Object near device (no effect on protection)",
+      "device_offline": "Device stopped reporting",
+      "device_online": "Device reporting again",
+      "power_loss": "Power lost",
+      "valve_stays_closed": "Valve stays closed after power returns",
+      "network_down": "Internet down",
+      "backend_down": "Server unreachable",
+      "link_restored": "Connection restored"
+    },
+    "valveClosedBy": {
+      "local_countdown": "local countdown",
+      "command": "shut-off command",
+      "power_loss": "power loss"
+    }
+  },
+  "tour": {
+    "next": "Next",
+    "prev": "Back",
+    "done": "Finish",
+    "progress": "{{current}} of {{total}}",
+    "home": [
+      {
+        "t": "Welcome",
+        "d": "This is your home screen. It shows what the system knows right now, and what it does not know."
+      },
+      {
+        "t": "Monitoring status",
+        "d": "The large panel shows the current situation. It never shows a reassuring status when data is old, missing or cannot be refreshed."
+      },
+      {
+        "t": "Emergency actions",
+        "d": "If you smell gas, leave first. The shut-off button sends a request; it does not prove the gas is off. 1906 is the LPG emergency line."
+      },
+      {
+        "t": "Device overview",
+        "d": "Last device contact, last valid gas reading and this phone's last refresh are different facts, shown separately."
+      },
+      {
+        "t": "Household readiness",
+        "d": "How many members have alerts registered, and your own checklist and practice. These are counts, not a safety score."
+      },
+      {
+        "t": "Suggested next steps",
+        "d": "Short suggestions based on what the system recorded. During a real warning only the urgent ones are shown."
+      },
+      {
+        "t": "Navigation",
+        "d": "Alerts, history and safety help are one tap away. You're ready."
+      }
+    ],
+    "alerts": [
+      {
+        "t": "Filters",
+        "d": "Show urgent warnings, device problems, resolved alerts or practice alerts. Practice is never mixed with real warnings."
+      },
+      {
+        "t": "Active alerts",
+        "d": "Anything happening right now appears here first, with \"Not yet seen by you\" until you mark it as seen."
+      },
+      {
+        "t": "Seen is not ended",
+        "d": "Marking an alert as seen tells your family you know. It does not stop a leak or end the alert."
+      },
+      {
+        "t": "Earlier alerts",
+        "d": "Older alerts are kept here. Open one to see its recorded timeline."
+      }
+    ],
+    "history": [
+      {
+        "t": "Last 7 days",
+        "d": "Recorded counts only. Zero incidents does not prove there was no leak."
+      },
+      {
+        "t": "Filters",
+        "d": "Choose a period, a type of event and whether to include practice."
+      },
+      {
+        "t": "Timeline",
+        "d": "Every recorded warning, shut-off request and family response, newest first. Tap an event to open its incident."
+      }
+    ],
+    "help": [
+      {
+        "t": "Safety steps",
+        "d": "Read these now so you know what to do. Leave first; use your phone only once you are outside."
+      },
+      {
+        "t": "Preparedness checklist",
+        "d": "A personal learning list. Tick items as you learn them; it is not a certificate."
+      },
+      {
+        "t": "Practice",
+        "d": "Short fictional scenarios to practise calmly. Nothing real is controlled or called."
+      },
+      {
+        "t": "Tutorials",
+        "d": "Replay any tour from here."
+      }
+    ],
+    "profile": [
+      {
+        "t": "Language",
+        "d": "Each family member can pick their own language."
+      },
+      {
+        "t": "Alerts on this phone",
+        "d": "See whether this browser can receive alerts, allow them, test them or turn them off. Phones can still delay notifications."
+      },
+      {
+        "t": "Accessibility",
+        "d": "Larger text and reduced motion make the app easier to use."
+      },
+      {
+        "t": "Privacy",
+        "d": "What your household can see about you, and what is never collected."
+      },
+      {
+        "t": "Install",
+        "d": "Add the app to your home screen to open it quickly."
+      }
+    ],
+    "manage": [
+      {
+        "t": "Your household",
+        "d": "Name, family seats and the current safety status of your home."
+      },
+      {
+        "t": "Sections",
+        "d": "Family, device, analytics, activity and reports. Every section of household management is one tap away."
+      },
+      {
+        "t": "Security activity",
+        "d": "Recent changes to your household, including refused attempts. Only administrators see this."
+      },
+      {
+        "t": "Things to check",
+        "d": "Simple, explained rules over your recorded data, such as interruptions or unacknowledged alerts. Tap one to go to the details."
+      }
+    ],
+    "family": [
+      {
+        "t": "Family seats",
+        "d": "Three family seats plus you as administrator. Pending invitations hold a seat until they are accepted, cancelled or expire."
+      },
+      {
+        "t": "Invite",
+        "d": "Enter an email to create a personal invitation link. It works once, only for that email, and expires in 72 hours."
+      },
+      {
+        "t": "People",
+        "d": "Open a person's menu to remove them or ask them to become administrator. Removing someone does not delete their account."
+      },
+      {
+        "t": "Invitations",
+        "d": "Send a new link if one was lost or expired (the old link stops working), or cancel an invitation to free its seat."
+      }
+    ],
+    "device": [
+      {
+        "t": "Your device",
+        "d": "Name, connection and pairing of your sensor."
+      },
+      {
+        "t": "Pairing",
+        "d": "Connect a new device with its pairing code, or add a virtual device for practice."
+      },
+      {
+        "t": "Device health",
+        "d": "Last communication, expected upload interval and sensor status. Only what the device actually reports is shown."
+      },
+      {
+        "t": "Latest readings",
+        "d": "The most recent valid gas and room readings."
+      },
+      {
+        "t": "Commands",
+        "d": "Shut-off requests and what the device reported. A report is not proof that the valve moved."
+      },
+      {
+        "t": "Troubleshooting",
+        "d": "What to check, based on the current device status."
+      }
+    ],
+    "analytics": [
+      {
+        "t": "Period and source",
+        "d": "Choose the last 24 hours, 7 or 30 days, or your own dates. Every section uses the same period."
+      },
+      {
+        "t": "Summary",
+        "d": "How long monitoring was available, interruptions, incidents and how quickly someone responded."
+      },
+      {
+        "t": "Gas sensors",
+        "d": "Raw sensor values, not concentrations. Gaps mean no data arrived. Each graph has a table view."
+      },
+      {
+        "t": "Temperature and humidity",
+        "d": "Room conditions near the device, shown for context."
+      },
+      {
+        "t": "Connection",
+        "d": "When the device was sending valid readings, and the longest interruptions."
+      },
+      {
+        "t": "Incidents",
+        "d": "Each incident is counted once. Practice incidents are kept separate."
+      },
+      {
+        "t": "Response time",
+        "d": "How long it took until someone marked an incident as seen."
+      },
+      {
+        "t": "Notifications",
+        "d": "Whether push is configured and who can receive it. Accepted is not the same as read."
+      },
+      {
+        "t": "Reports",
+        "d": "Open a printable summary, or download CSV files for this period."
+      }
+    ],
+    "sys_overview": [
+      {
+        "t": "System health",
+        "d": "Fleet-level counts only. Open a section for detail."
+      },
+      {
+        "t": "Sections",
+        "d": "Diagnostics, telemetry, simulation, research and audit live in these tabs."
+      }
+    ],
+    "sys_devices": [
+      {
+        "t": "Provisioning",
+        "d": "Create a device identity and secret for flashing into firmware."
+      },
+      {
+        "t": "Diagnostics",
+        "d": "Heartbeat, validity and communication errors per device."
+      }
+    ],
+    "sys_telemetry": [
+      {
+        "t": "Live readings",
+        "d": "Raw ADC values with baseline and experimental threshold. These are not PPM."
+      },
+      {
+        "t": "Threshold",
+        "d": "Threshold = baseline + max(100, 30 %). Three consecutive readings above it raise a warning."
+      }
+    ],
+    "sys_analysis": [
+      {
+        "t": "Graphs",
+        "d": "Each sensor is plotted on its own ADC axis with baseline and threshold overlays."
+      }
+    ],
+    "sys_events": [
+      {
+        "t": "Events",
+        "d": "Warning frequency, command latency and notification outcomes."
+      }
+    ],
+    "sys_lab": [
+      {
+        "t": "Sessions",
+        "d": "Start a named collection session. Readings are tagged with it."
+      },
+      {
+        "t": "Export",
+        "d": "Export a session as CSV for the AIML notebook."
+      }
+    ],
+    "sys_simulation": [
+      {
+        "t": "Scenario",
+        "d": "Pick one of 25 reproducible scenarios and a seed."
+      },
+      {
+        "t": "Controls",
+        "d": "Start, pause, change speed or inject custom readings."
+      },
+      {
+        "t": "Timeline",
+        "d": "Every detection, outage and command step is logged here."
+      }
+    ],
+    "sys_aiml": [
+      {
+        "t": "Models",
+        "d": "Isolation Forest and K-Means results trained locally on ambient data."
+      },
+      {
+        "t": "Limitations",
+        "d": "No labelled LPG leak data exists, so there is no accuracy claim."
+      }
+    ],
+    "sys_security": [
+      {
+        "t": "Audit log",
+        "d": "Sensitive actions and rejected attempts. Secrets are never shown."
+      }
+    ],
+    "activity": [
+      {
+        "t": "Filters",
+        "d": "Show everything, or only family, device, household settings or security events."
+      },
+      {
+        "t": "What is included",
+        "d": "A short description of the selected filter."
+      },
+      {
+        "t": "Timeline",
+        "d": "Events grouped by day, newest first. Refused attempts are marked. Use 'Show older activity' to go further back."
+      }
+    ],
+    "reports": [
+      {
+        "t": "Print or save",
+        "d": "Opens the A4 print layout of this report. Print it or save it as a PDF from there; nothing is uploaded."
+      },
+      {
+        "t": "Report header",
+        "d": "Household, period, time generated and data source."
+      },
+      {
+        "t": "Not a certificate",
+        "d": "This is a summary of recorded prototype data, not proof of safety."
+      },
+      {
+        "t": "Limitations",
+        "d": "What the figures can and cannot tell you."
+      },
+      {
+        "t": "CSV downloads",
+        "d": "Download the underlying data for the same period."
+      }
+    ],
+    "plat_overview": [
+      {
+        "t": "Platform at a glance",
+        "d": "Counts of households and devices, measured now. Demonstration households are counted separately."
+      },
+      {
+        "t": "Operational observations",
+        "d": "Each observation names its evidence, time window and a next step. No rule predicts leaks or scores homes."
+      },
+      {
+        "t": "Data sources",
+        "d": "Physical, device-test, practice and demonstration data are always labelled and never mixed."
+      }
+    ],
+    "plat_households": [
+      {
+        "t": "Anonymous references",
+        "d": "Households appear as H-xxxxxxxx. Names, members and household activity stay private."
+      },
+      {
+        "t": "Search and filters",
+        "d": "Filter by lifecycle, device state or operational issues. Results are paged on the server."
+      },
+      {
+        "t": "Lifecycle",
+        "d": "There is no platform delete or suspend: a household archives itself when its last member leaves."
+      }
+    ],
+    "plat_devices": [
+      {
+        "t": "Provisioning",
+        "d": "Provision a unit to get its secret and a single-use pairing code. The secret is shown only once."
+      },
+      {
+        "t": "Fleet filters",
+        "d": "Find connected, disconnected, never-reported, unpaired or practice devices."
+      },
+      {
+        "t": "Live versus reported",
+        "d": "Connectivity is live; sensor states are as last reported by the device."
+      },
+      {
+        "t": "Device details",
+        "d": "Open a device for firmware, credential state and 24-hour data quality. There is no remote valve control."
+      }
+    ],
+    "plat_analytics": [
+      {
+        "t": "Reporting period",
+        "d": "Choose 24 hours, 7 days or 30 days. Every section uses the same period."
+      },
+      {
+        "t": "Fleet availability",
+        "d": "Device-time weighted coverage from hourly summaries; pending hours are not downtime."
+      },
+      {
+        "t": "Incident statistics",
+        "d": "Aggregate counts only. Response timing is hidden for small groups."
+      },
+      {
+        "t": "Firmware and limitations",
+        "d": "Firmware as reported; no version is labelled obsolete without a compatibility policy."
+      }
+    ],
+    "plat_notifications": [
+      {
+        "t": "Configuration",
+        "d": "Shows whether Web Push keys are configured on this server."
+      },
+      {
+        "t": "Provider acceptance",
+        "d": "Accepted means the push service took the message, not that it was seen."
+      },
+      {
+        "t": "Failure categories",
+        "d": "Why messages were not attempted or failed, without exposing endpoints or recipients."
+      }
+    ],
+    "plat_research": [
+      {
+        "t": "Consent",
+        "d": "Only consenting, active, non-demonstration households are eligible, checked at export time."
+      },
+      {
+        "t": "Provenance",
+        "d": "Physical, device-test, lab, practice and demonstration data are counted separately."
+      },
+      {
+        "t": "Exports",
+        "d": "Hourly, pseudonymised exports require a stated purpose and are recorded."
+      }
+    ],
+    "plat_health": [
+      {
+        "t": "Database health",
+        "d": "Connection, measured response time, size and the runtime role's privileges."
+      },
+      {
+        "t": "Hourly summaries",
+        "d": "Backlog, last successful run and backfill progress. Stale summaries fall back to raw readings."
+      },
+      {
+        "t": "Retention and storage",
+        "d": "Raw readings are deleted only after their hour is summarised."
+      },
+      {
+        "t": "Household databases",
+        "d": "Each household's data is in its own database on this server. See whether each is ready, its schema version, when its figures were last synchronised (fresh, out of date, never) and maintenance failures. You see references and counts only, never household data or credentials. Backups restore one household at a time; writes after a backup are not in it."
+      }
+    ],
+    "plat_reports": [
+      {
+        "t": "Printable report",
+        "d": "An A4 operational report for the selected period, with limitations."
+      },
+      {
+        "t": "CSV exports",
+        "d": "Aggregate datasets only; each download is recorded."
+      },
+      {
+        "t": "Interpretation",
+        "d": "Figures describe recorded evidence and cannot establish that any home is safe."
+      }
+    ],
+    "practice": [
+      {
+        "t": "Practice mode",
+        "d": "Nothing in practice is real: no device, notification or phone call is used."
+      },
+      {
+        "t": "Guided scenarios",
+        "d": "Six short situations. Choose what you would do and read why. There is no score or timer."
+      },
+      {
+        "t": "Virtual device",
+        "d": "Missions on the household's virtual device show the real screens with simulated readings."
+      }
+    ]
+  },
+  "activity": {
+    "household_create": "Household created",
+    "invitation_create": "Invitation sent",
+    "invitation_revoke": "Invitation cancelled",
+    "invitation_accept": "Member joined",
+    "member_remove": "Member removed",
+    "member_leave": "Member left",
+    "household_transfer_admin": "Administrator changed",
+    "device_pair": "Device connected",
+    "device_create_virtual": "Virtual device added",
+    "device_rename": "Device renamed",
+    "device_unpair": "Device disconnected",
+    "alert_acknowledge": "Alert marked as seen",
+    "command_request": "Shut-off requested",
+    "command_ack": "Device answered a shut-off",
+    "simulation_start": "Practice started",
+    "household_research_consent": "Research permission changed",
+    "device_warning_raised": "Device warning",
+    "device_warning_cleared": "Device warning ended",
+    "device_local_isolation": "Device shut off gas locally",
+    "device_manual_shutoff": "Manual shut-off at device",
+    "device_manual_restore": "Gas restored at device",
+    "device_boot": "Device restarted",
+    "other": "Other activity",
+    "household_admin_seat": "Administrator's seat choice changed",
+    "household_rename": "Household renamed",
+    "household_archive": "Household closed",
+    "invitation_regenerate": "Invitation link renewed",
+    "household_transfer_initiated": "Administrator change requested",
+    "household_transfer_completed": "Administrator changed",
+    "household_transfer_declined": "Administrator change declined",
+    "household_transfer_cancelled": "Administrator change withdrawn",
+    "rejected": "Refused",
+    "household_export": "Data downloaded"
+  },
+  "transfer": {
+    "offerTitle": "Become the household administrator?",
+    "offerBody": "{name} has asked you to manage this household: invite and remove family members and manage the device.",
+    "accept": "Accept",
+    "decline": "Decline",
+    "accepted": "You are now the household administrator.",
+    "declined": "You declined the request.",
+    "until": "Open until {time}"
+  },
+  "an": {
+    "intro": "Recorded data for your household, for the period you choose. Times are Indian Standard Time.",
+    "period": "Reporting period",
+    "p24h": "Last 24 hours",
+    "p7d": "Last 7 days",
+    "p30d": "Last 30 days",
+    "pCustom": "Custom",
+    "from": "From",
+    "to": "To",
+    "apply": "Show",
+    "customHint": "Whole days in Indian time, up to 31 days. The end date is included.",
+    "loading": "Loading",
+    "source": "Data source",
+    "sourcePhysical": "Physical device",
+    "sourcePractice": "Practice (virtual)",
+    "periodShown": "{from} to {to}",
+    "latestData": "Latest data: {time}",
+    "noLatest": "No data in this period",
+    "timesIST": "Times in IST",
+    "practiceBanner": "You are looking at practice data from the virtual device. It is generated, not measured, and is never counted in real monitoring figures.",
+    "badgePractice": "Practice data",
+    "unavailable": "Not available",
+    "durS": "{s} s",
+    "durMS": "{m} min {s} s",
+    "durHM": "{h} h {m} min",
+    "durDH": "{d} d {h} h",
+    "monitored": "Monitoring available",
+    "measuredFor": "Measured over {d}",
+    "coverageShort_practice": "Not measured for practice data",
+    "coverageShort_no_device": "No physical device",
+    "coverageShort_not_paired_in_period": "Device was not paired yet",
+    "interruptions": "Interruptions",
+    "longest": "Longest: {d}",
+    "incidents": "Incidents",
+    "activeResolved": "{active} active · {resolved} resolved",
+    "ackMedian": "Typical time to first acknowledgement",
+    "noAckData": "No acknowledgement data",
+    "sample": "Based on {n}",
+    "ackPracticeShort": "Not measured for practice",
+    "secGas": "Gas sensors",
+    "secEnv": "Temperature and humidity",
+    "secAvail": "Connection and monitoring",
+    "secAlerts": "Alerts and response",
+    "secReports": "Reports and exports",
+    "gasTitle": "Gas sensor readings (highest per interval)",
+    "gasExplain": "Raw sensor values (0 to 4095) from MQ-6 (LPG) and MQ-2. These are not gas concentrations. The line shows the highest valid value in each interval and breaks where no data arrived.",
+    "unitRaw": "raw ADC",
+    "mq6": "MQ-6 (LPG)",
+    "mq2": "MQ-2 (smoke/gas)",
+    "threshold": "{sensor} device threshold",
+    "gasSummary": "MQ-6 ranged from {min} to {max} over {n} valid readings.",
+    "noReadings": "No readings in this period",
+    "min": "Lowest",
+    "avg": "Average",
+    "max": "Highest",
+    "readings": "Readings",
+    "validReadings": "Valid readings",
+    "minAvgMax": "Lowest {min} · average {avg} · highest {max}",
+    "thresholdNote": "Threshold lines are the values configured on the device (prototype reference values, not calibrated safety limits). Readings from sensors reported as invalid are left out.",
+    "tempTitle": "Temperature",
+    "tempExplain": "Average temperature near the device in each interval (DHT22).",
+    "humTitle": "Humidity",
+    "humExplain": "Average relative humidity near the device in each interval (DHT22).",
+    "envSummary": "{label}: lowest {min}, average {avg}, highest {max}.",
+    "envNote": "Temperature and humidity are shown for context only. They do not indicate whether gas is present.",
+    "availTitle": "Monitoring available per day",
+    "availExplain": "Share of each day with valid gas readings from the physical device.",
+    "availSummary": "Monitoring was available {pct} % of the measured time across {days} days.",
+    "connected": "Device connected",
+    "connectedHelp": "Any reading arrived, even with a sensor fault.",
+    "monitoredHelp": "Valid readings from both gas sensors arrived.",
+    "gapTotal": "Time without readings",
+    "interruptionsN": "Interruptions: {n}",
+    "gapsTitle": "Longest interruptions",
+    "noGaps": "No interruptions in this period.",
+    "coverageDef": "A reading counts for the time until the next reading, up to {window}. Time not covered by any reading is an interruption. Measured from pairing or the start of the period, until now.",
+    "coverageReason_practice": "Connection figures are only measured for a physical device. Practice data is generated on demand.",
+    "coverageReason_no_device": "No physical device is connected to this household, so nothing has been monitored.",
+    "coverageReason_not_paired_in_period": "The physical device was paired after this period ended.",
+    "noAlerts": "No incidents recorded in this period",
+    "noAlertsBody": "This only means no alert was raised while data was arriving. It is not proof that there was no risk, especially during interruptions.",
+    "alertsTitle": "Incidents per day",
+    "alertsExplain": "Each incident is counted once, however many readings or notifications it produced.",
+    "count": "incidents",
+    "alertsSummary": "{n} incidents, {critical} urgent.",
+    "activeResolvedLabel": "Active / resolved",
+    "durationMedian": "Typical duration",
+    "otherIncidents": "Not counted above: {practice} practice incidents and {test} incidents during device test mode.",
+    "ackTitle": "Time to first acknowledgement",
+    "ackExplain": "From when an incident started until the first household member marked it as seen.",
+    "ackPractice": "Not measured for practice runs: they are acknowledged automatically for the person who started them.",
+    "ackMedianLabel": "Median",
+    "ackMeanLabel": "Average",
+    "ackMaxLabel": "Slowest",
+    "ackCount": "Acknowledged",
+    "ackStats": "{acked} of {n}",
+    "unacked": "Not acknowledged by anyone: {n}",
+    "notifTitle": "Notifications",
+    "pushConfigured": "Push notifications are configured on this server.",
+    "pushNotConfigured": "Push notifications are not configured on this server, so alerts are shown in the app only.",
+    "noAttempts": "No push notifications were attempted for real incidents in this period.",
+    "accepted": "Accepted by push service",
+    "failed": "Failed",
+    "skipped": "Not sent",
+    "acceptedHelp": "Accepted means the push service took the message. It does not confirm the phone showed it or that anyone read it.",
+    "reason_not_configured": "Push not configured",
+    "reason_no_subscription": "No device registered for push",
+    "reason_disabled": "Turned off by the member",
+    "reason_practice": "Practice run",
+    "reason_other": "Other reason",
+    "reason_provider_error": "Push service error",
+    "readinessTitle": "Who can receive push notifications",
+    "readyCount": "{ready} of {total} members have push enabled on at least one device.",
+    "readyYes": "Ready",
+    "readyNo": "No device registered",
+    "readyOff": "Turned off",
+    "cmdTitle": "Shut-off commands",
+    "cmdExplain": "Requests to close the gas valve and what the device reported back.",
+    "cmdValveNote": "The valve hardware on this device has not been validated. A device report that a command was executed does not prove the valve physically moved.",
+    "cmdNone": "No shut-off commands in this period.",
+    "cmdPhysical": "Physical device",
+    "cmdPractice": "Simulated",
+    "cmdRequested": "Requested {time}",
+    "cmdBy": "by {name}",
+    "cmdByUnknown": "by a former member or automatically",
+    "cmdDeviceReport": "Device reported {status} at {time}",
+    "cmdNoReport": "No report from the device",
+    "cmdFailure": "Reason: {reason}",
+    "insightsTitle": "Things to check",
+    "insightsNote": "Simple rules applied to your recorded data. No prediction and no safety score.",
+    "noInsights": "Nothing needs your attention in this period, based on the data received.",
+    "noDeviceTitle": "No device",
+    "devHealth": "Device health",
+    "online": "Online",
+    "offline": "Offline",
+    "kindPhysical": "Physical device",
+    "kindVirtual": "Virtual device (practice)",
+    "devName": "Device",
+    "devType": "Type",
+    "lastComm": "Last communication",
+    "noReport": "Never",
+    "pairedOn": "Paired",
+    "expectedInterval": "Expected upload interval",
+    "evidenceWindow": "Counted offline after",
+    "firmware": "Firmware",
+    "notReported": "Not reported",
+    "sensorsTitle": "Sensors",
+    "sensorOk": "OK",
+    "sensorBad": "fault",
+    "sensorUnknown": "unknown",
+    "heartbeatNote": "Communication health is worked out from readings received. The server keeps the last contact time but no separate heartbeat history.",
+    "unsupported": "Network delay, signal strength and battery level are not measured by this prototype, so they are not shown.",
+    "latestReadings": "Latest valid readings",
+    "latestGas": "Gas sensors",
+    "latestEnv": "Temperature and humidity",
+    "troubleTitle": "Troubleshooting",
+    "tr_ok": "The device is reporting normally. If readings look unusual, check that the sensor is not covered and the room is ventilated.",
+    "tr_never": "The device has never sent a reading. Check that it is powered, connected to Wi-Fi and was paired with this household.",
+    "tr_offline": "No recent readings. Check power and Wi-Fi near the device, then wait a minute. Until readings return, the household is not being monitored.",
+    "tr_sensor": "A gas sensor is reporting a fault. Readings from that sensor are left out. Check the wiring and let the sensor warm up after a restart.",
+    "tr_virtual": "This is a virtual device for practice. It does not monitor your home. Connect a physical device to start real monitoring.",
+    "openReport": "Open printable report",
+    "exportTitle": "Download data (CSV)",
+    "exportExplain": "Files contain only your household's data for the selected period. They are generated when you click and are not stored or shared.",
+    "export_readings": "Sensor readings",
+    "export_alerts": "Incidents",
+    "export_availability": "Daily availability",
+    "export_notifications": "Notifications",
+    "export_commands": "Commands",
+    "export_activity": "Activity log",
+    "rangeErrorTitle": "This period cannot be shown",
+    "rangeError_RANGE_INVALID": "The dates are not valid. Choose a start date on or before the end date.",
+    "rangeError_RANGE_TOO_LONG": "Choose a period of 31 days or less.",
+    "rangeError_RANGE_IN_FUTURE": "The period starts in the future.",
+    "resetPeriod": "Show the last 7 days",
+    "reportShort": "Report",
+    "reportShortValue": "Last 7 days",
+    "last7": "Last 7 days",
+    "openAnalytics": "Open analytics",
+    "print": "Print or save as PDF",
+    "reportEyebrow": "Household monitoring summary",
+    "reportTitle": "{name}",
+    "generated": "Generated {time}",
+    "reportSourcePhysical": "Physical device data",
+    "reportSourcePractice": "Practice data (not measured)",
+    "reportDisclaimer": "Summary of data recorded by an academic prototype. It is not a safety certificate, inspection report or proof that the home is free of gas leaks.",
+    "reportSummary": "Summary",
+    "reportDevice": "Device",
+    "reportLimits": "Limitations",
+    "lim1": "Gas values are raw sensor readings, not calibrated concentrations. No ppm, consumption or leak volume is claimed.",
+    "lim2": "Periods without readings are interruptions. Nothing is known about gas levels during them.",
+    "lim3": "Notification figures show what the push service accepted, not what people received or read.",
+    "lim4": "A device report that a shut-off command was executed does not prove the valve moved unless valve hardware has been validated.",
+    "lim5": "Practice and device test-mode data are excluded from real figures.",
+    "lim6": "Raw readings are kept for a limited time (30 days by default), so older periods may be incomplete.",
+    "activityFilter": "Show activity",
+    "af_all": "All",
+    "af_family": "Family",
+    "af_device": "Device",
+    "af_admin": "Household settings",
+    "af_security": "Security",
+    "afHelp_all": "Everything recorded for your household, newest first. Account sign-ins are private and not shown.",
+    "afHelp_family": "Invitations, members joining or leaving, and administrator changes.",
+    "afHelp_device": "Pairing, device warnings, shut-off commands and practice runs.",
+    "afHelp_admin": "Household name, seats, research permission and closure.",
+    "afHelp_security": "Refused attempts and sensitive changes such as removals, revoked invitations and administrator transfers.",
+    "bySystem": "Automatic",
+    "formerMember": "Former member",
+    "loadMore": "Show older activity",
+    "loadFailed": "Could not load more activity. Check your connection and try again.",
+    "endOfLog": "That is everything recorded.",
+    "loadingPage": "Loading household data…",
+    "errorTitle": "This page could not be loaded",
+    "errorBody": "Nothing was changed. Check your connection and try again. If it keeps happening, the server may be unavailable.",
+    "retry": "Try again",
+    "thresholdShort": "{sensor} threshold",
+    "partialDayNote": "Lighter bars are partial days (pairing day or today); the table shows the measured hours.",
+    "measuredHours": "Measured hours",
+    "measuredSpan": "Measured from {from} to {to} (IST).",
+    "howCalculated": "How this is calculated",
+    "activeNowNotice": "Active alerts right now: {n}. Open alerts",
+    "monitoringNowLabel": "Monitoring right now",
+    "monitoringNowYes": "Yes: the device is online and both gas sensors report valid readings.",
+    "monitoringNowOffline": "No: the device is offline, so the household is not being monitored.",
+    "monitoringNowSensor": "No: a gas sensor reports a fault.",
+    "monitoringNowNever": "No: the device has never reported.",
+    "sensorsLastReported": "Last reported sensor condition",
+    "asOf": "as of {time}",
+    "staleReading": "older than the offline limit",
+    "onThisPage": "On this page",
+    "navSummary": "Summary",
+    "navConnection": "Device connection",
+    "printUseDocument": "To print this report on A4, use \"Print or save as PDF\" on the Reports page. It opens the print layout."
+  },
+  "insight": {
+    "noDevice": {
+      "title": "No device connected",
+      "body": "Nothing is being monitored yet.",
+      "action": "Connect a device"
+    },
+    "practiceOnly": {
+      "title": "Only a practice device",
+      "body": "The virtual device generates practice data. Your home is not monitored.",
+      "action": "Connect a physical device"
+    },
+    "neverReported": {
+      "title": "Device has never reported",
+      "body": "No reading has been received from the physical device.",
+      "action": "Check the device"
+    },
+    "deviceOffline": {
+      "title": "Device offline",
+      "body": "Last contact {since}. The household is not being monitored right now.",
+      "action": "Check power and Wi-Fi"
+    },
+    "sensorFault": {
+      "title": "Gas sensor fault",
+      "body": "A gas sensor reports a fault. Its readings are left out.",
+      "action": "See troubleshooting"
+    },
+    "noValidGas": {
+      "title": "No valid gas readings",
+      "body": "Readings arrived, but none had valid gas sensor values.",
+      "action": "Review the data"
+    },
+    "insufficientData": {
+      "title": "Very little data",
+      "body": "Only {n} valid readings in this period, too few to describe it.",
+      "action": "Review the data"
+    },
+    "interruptions": {
+      "title": "Monitoring interrupted {n} times",
+      "body": "The longest interruption lasted about {longestMin} minutes.",
+      "action": "See the interruptions"
+    },
+    "lowCoverage": {
+      "title": "Monitoring available {pct} % of the time",
+      "body": "For the rest of the period, no valid readings arrived.",
+      "action": "See availability"
+    },
+    "activeAlerts": {
+      "title": "Active incidents: {n}",
+      "body": "An incident is active now.",
+      "action": "Open alerts"
+    },
+    "unacknowledged": {
+      "title": "Not acknowledged: {n}",
+      "body": "No household member marked these incidents as seen.",
+      "action": "Review response"
+    },
+    "repeatedWarnings": {
+      "title": "Repeated possible-leak warnings: {n}",
+      "body": "Several possible-leak incidents in one period. Check the area around the cylinder and the sensor.",
+      "action": "Review incidents"
+    },
+    "pushNotConfigured": {
+      "title": "Push notifications not configured",
+      "body": "Alerts appear only inside the app on this server.",
+      "action": "See notification status"
+    },
+    "membersWithoutPush": {
+      "title": "Members without push: {n}",
+      "body": "They have not enabled notifications on any device.",
+      "action": "Open family"
+    },
+    "invitationExpiring": {
+      "title": "Invitations expiring soon: {n}",
+      "body": "A pending invitation expires within 24 hours.",
+      "action": "Open family"
+    }
+  },
+  "print": {
+    "toolbar": "Print controls",
+    "back": "Back to report",
+    "previewHint": "A4 print layout. On small screens it is shown scaled down; it prints at full A4 size.",
+    "period": "Period",
+    "generated": "Generated",
+    "dataSource": "Data",
+    "timezone": "Time zone",
+    "sourceDemo": "Synthetic demonstration data (not real monitoring)",
+    "s1": "1. Summary",
+    "s2": "2. Sensor analytics",
+    "s3": "3. Monitoring and incidents",
+    "s4": "4. Commands and limitations",
+    "statusAtGeneration": "Status when generated",
+    "attention": "Attention",
+    "note": "Note",
+    "from": "From",
+    "to": "To",
+    "duration": "Duration",
+    "requested": "Requested",
+    "sourceCol": "Source",
+    "status": "Status",
+    "deviceReport": "Device report",
+    "requestedBy": "Requested by",
+    "footer": "Jaagruthi Kaavalu household monitoring summary, generated {time}. Academic prototype; not a safety certificate.",
+    "ist": "India Standard Time (UTC+05:30)"
+  },
+  "demo": {
+    "banner": "Demonstration household: the readings shown are synthetic test data, not real monitoring."
+  },
+  "plat": {
+    "title": "Platform administration",
+    "role": "System administrator",
+    "groupPlatform": "Platform",
+    "groupEngineering": "Engineering tools",
+    "menu": "Sections",
+    "nav": {
+      "overview": "Overview",
+      "households": "Households",
+      "devices": "Devices",
+      "analytics": "Analytics",
+      "notifications": "Notifications",
+      "research": "Research",
+      "activity": "Activity",
+      "reports": "Reports",
+      "health": "System health"
+    },
+    "privacy": "Platform pages show aggregate figures and anonymous household references. Names, emails and household activity stay private to each household.",
+    "prototype": "Academic prototype, not certified gas-safety equipment. Operational analytics cannot establish that any home is safe.",
+    "period": "Reporting period",
+    "p24h": "24 hours",
+    "p7d": "7 days",
+    "p30d": "30 days",
+    "periodLabel": "{from} to {to} (IST)",
+    "measuredAt": "Measured {time}",
+    "unavailable": "Not available",
+    "unavailableBody": "This information could not be loaded. It is shown as unavailable, not as zero.",
+    "demoExcluded": "Demonstration households (synthetic data) are counted separately and excluded from these figures.",
+    "search": "Search",
+    "apply": "Apply",
+    "reset": "Reset",
+    "filters": "Filters",
+    "prev": "Previous",
+    "next": "Next",
+    "pageOf": "Page {page} of {pages}",
+    "results": "{n, plural, one {# result} other {# results}}",
+    "never": "Never",
+    "none": "None",
+    "yes": "Yes",
+    "no": "No",
+    "unknown": "Unknown",
+    "back": "Back",
+    "howDefined": "How these figures are defined",
+    "tableAlt": "Data table",
+    "overview": {
+      "households": "Households",
+      "householdsHint": "{archived} archived · {demo} demonstration",
+      "active": "Active households",
+      "activeDef": "Not archived and at least one member (not based on sign-in activity).",
+      "physical": "Physical devices",
+      "physicalHint": "{paired} paired · {unpaired} unpaired",
+      "virtual": "Practice (virtual) devices",
+      "connected": "Connected now",
+      "connectedDef": "Paired physical devices whose last contact is within their evidence window (90 s or 3 × the upload interval).",
+      "disconnected": "Disconnected",
+      "neverReported": "Never reported",
+      "monitoringNow": "Monitoring now",
+      "monitoringDef": "Connected and both gas sensors valid in the last report.",
+      "sensorFault": "Gas sensor fault reported",
+      "incidents": "Real incidents active now",
+      "incidentsHint": "{test} device test · {practice} practice · {demo} demonstration",
+      "rollups": "Hourly summaries",
+      "rollupsOk": "Up to date",
+      "rollupsStale": "Awaiting processing",
+      "rollupsNever": "Never run",
+      "lastRun": "Last successful run {when}",
+      "pending": "{n, plural, one {# hour awaits} other {# hours await}} aggregation",
+      "statusChart": "Physical device status (now)",
+      "statusExplain": "Current state of every non-revoked physical device outside demonstration households. Measured now; there is no history for this figure.",
+      "insights": "Operational observations",
+      "noInsights": "No rule found evidence of a platform problem. This does not mean that every home is safe.",
+      "recent": "Recent platform activity",
+      "viewAll": "View all activity"
+    },
+    "sev": {
+      "critical": "Critical",
+      "warning": "Needs attention",
+      "info": "For information"
+    },
+    "win": {
+      "now": "Now",
+      "period": "Selected period",
+      "7d": "Last 7 days"
+    },
+    "insight": {
+      "db_privileged": {
+        "t": "The application's database connection is privileged",
+        "d": "The runtime connection is {metric}. Ordinary requests should use the restricted jk_app login.",
+        "a": "See database roles"
+      },
+      "stale_devices": {
+        "t": "{metric, plural, one {# device has} other {# devices have}} stale telemetry",
+        "d": "These paired devices have reported before but not within their evidence window.",
+        "a": "Review disconnected devices"
+      },
+      "stale_device": {
+        "t": "One device has stale telemetry",
+        "d": "A paired device has reported before but not within its evidence window.",
+        "a": "Review the device"
+      },
+      "sensor_faults": {
+        "t": "{metric, plural, one {# device reports} other {# devices report}} a gas sensor fault",
+        "d": "Their last report marked MQ-6 or MQ-2 readings invalid. A connected device can still be without valid gas monitoring.",
+        "a": "Review devices with issues"
+      },
+      "repeated_interruptions": {
+        "t": "{metric, plural, one {# device had} other {# devices had}} repeated interruptions",
+        "d": "Three or more recorded communication interruptions of at least 1 second in the selected period.",
+        "a": "Open connectivity analytics"
+      },
+      "rollup_stale": {
+        "t": "Hourly aggregation has not run recently",
+        "d": "Last successful run: {metric} hours ago (\"never\" if it has not run). Analytics fall back to raw readings, which is slower.",
+        "a": "Open maintenance status"
+      },
+      "rollup_backlog": {
+        "t": "{metric, plural, one {# hour awaits} other {# hours await}} aggregation",
+        "d": "Completed hours are waiting for the maintenance worker. Their analytics are read from raw readings meanwhile.",
+        "a": "Open maintenance status"
+      },
+      "retention_pressure": {
+        "t": "Aggregation work is close to the raw-retention limit",
+        "d": "The oldest pending hour is {metric} days old. Raw readings are kept only until they are summarised, so retention is held back.",
+        "a": "Run the maintenance command"
+      },
+      "backfill_incomplete": {
+        "t": "Historical backfill is incomplete",
+        "d": "Telemetry recorded before Phase 4 is still read raw until the backfill finishes.",
+        "a": "Open maintenance status"
+      },
+      "push_failures": {
+        "t": "Push notification failures are accumulating",
+        "d": "{metric} % of push attempts in the last 7 days were refused by the push service.",
+        "a": "Open notification health"
+      },
+      "push_unconfigured": {
+        "t": "Web Push is not configured",
+        "d": "Alerts are recorded in the app; no push messages are attempted on this server.",
+        "a": "Open notification health"
+      },
+      "never_reported": {
+        "t": "{metric, plural, one {# device has} other {# devices have}} never reported",
+        "d": "Provisioned physical devices with no telemetry received yet.",
+        "a": "Review these devices"
+      },
+      "unpaired": {
+        "t": "{metric, plural, one {# device remains} other {# devices remain}} unpaired",
+        "d": "Provisioned physical devices not yet assigned to a household.",
+        "a": "Review unpaired devices"
+      },
+      "firmware_unknown": {
+        "t": "{metric, plural, one {# device reports} other {# devices report}} no firmware version",
+        "d": "Firmware inventory is incomplete for these devices.",
+        "a": "Open firmware inventory"
+      },
+      "coverage_evidence": {
+        "t": "Connectivity evidence is incomplete for this period",
+        "d": "{metric} % of device time is still awaiting aggregation, so fleet coverage describes only part of the period.",
+        "a": "Open maintenance status"
+      },
+      "research_quality": {
+        "t": "Research data quality is limited",
+        "d": "Only {metric} % of eligible readings have both gas sensors valid.",
+        "a": "Open research data"
+      }
+    },
+    "hh": {
+      "intro": "Each household appears only as an anonymous reference. The platform cannot see names, member identities, invitations or household activity.",
+      "searchLabel": "Household reference",
+      "searchPh": "H-1a2b3c4d",
+      "status": "Status",
+      "device": "Device",
+      "sort": "Sort",
+      "st": {
+        "all": "All",
+        "active": "Active",
+        "archived": "Archived",
+        "demonstration": "Demonstration"
+      },
+      "dev": {
+        "all": "All",
+        "with_device": "With a physical device",
+        "no_device": "No physical device",
+        "disconnected": "Device disconnected",
+        "never_reported": "Device never reported",
+        "issues": "Any operational issue"
+      },
+      "so": {
+        "created_desc": "Newest first",
+        "created_asc": "Oldest first",
+        "contact_desc": "Latest device contact",
+        "members_desc": "Most members"
+      },
+      "col": {
+        "ref": "Household",
+        "registered": "Registered",
+        "status": "Status",
+        "members": "Members",
+        "seats": "Family seats",
+        "device": "Physical device",
+        "contact": "Last device contact",
+        "issues": "Operational issues",
+        "consent": "Research consent"
+      },
+      "devState": {
+        "none": "None",
+        "connected": "Connected",
+        "disconnected": "Disconnected",
+        "never_reported": "Never reported"
+      },
+      "issue": {
+        "no_device": "No device",
+        "device_never_reported": "Device never reported",
+        "device_disconnected": "Device disconnected",
+        "sensor_fault": "Sensor fault",
+        "no_admin": "No administrator"
+      },
+      "seats": "{used} of 3",
+      "pendingInv": "{n, plural, one {# pending invitation} other {# pending invitations}}",
+      "practice": "Practice device",
+      "demo": "Demonstration",
+      "empty": "No households match these filters.",
+      "detailTitle": "Household {ref}",
+      "lifecycle": "Lifecycle",
+      "registeredOn": "Registered on",
+      "archivedOn": "Archived on",
+      "notArchived": "Not archived",
+      "admin": "Administrator assigned",
+      "membersCount": "Accounts",
+      "devices": "Devices",
+      "incidents30": "Incidents in the last 30 days",
+      "real": "Real",
+      "testMode": "Device test",
+      "practiceInc": "Practice",
+      "activeNow": "Active now",
+      "noActions": "Platform administrators cannot archive, suspend or delete households here: a lifecycle change could disable a family's monitoring. A household is archived automatically when its last member leaves."
+    },
+    "dev": {
+      "intro": "Every provisioned device. Live status uses the evidence window; sensor states are as last reported by the device.",
+      "filter": {
+        "all": "All",
+        "connected": "Connected",
+        "disconnected": "Disconnected",
+        "never_reported": "Never reported",
+        "unpaired": "Unpaired",
+        "physical": "Physical",
+        "virtual": "Practice (virtual)",
+        "issues": "With issues",
+        "revoked": "Decommissioned"
+      },
+      "firmware": "Firmware",
+      "anyFirmware": "Any version",
+      "unknownFirmware": "Unknown (not reported)",
+      "searchLabel": "Serial or household reference",
+      "col": {
+        "serial": "Serial",
+        "type": "Type",
+        "state": "State",
+        "household": "Household",
+        "firmware": "Firmware",
+        "contact": "Last contact",
+        "connectivity": "Connectivity",
+        "sensors": "Sensors (last report)"
+      },
+      "kind": {
+        "physical": "Physical",
+        "virtual": "Practice"
+      },
+      "state": {
+        "unpaired": "Unpaired",
+        "active": "Active",
+        "revoked": "Decommissioned"
+      },
+      "conn": {
+        "connected": "Connected",
+        "disconnected": "Disconnected",
+        "never_reported": "Never reported",
+        "virtual": "Practice device",
+        "revoked": "Decommissioned"
+      },
+      "sensorOk": "valid",
+      "sensorBad": "invalid",
+      "sensorNone": "no report",
+      "empty": "No devices match these filters.",
+      "identity": "Identity",
+      "registered": "Registered",
+      "paired": "Paired",
+      "notPaired": "Not paired",
+      "interval": "Sampling interval (reported)",
+      "window": "Evidence window",
+      "reported": "Last reported state",
+      "reportedAsOf": "As last reported {when}. Not a live reading.",
+      "uptime": "Uptime (reported)",
+      "rssi": "Wi-Fi signal (reported)",
+      "commErrors": "Communication errors (reported)",
+      "valve": "Valve (reported)",
+      "valveValidated": "Valve hardware validated",
+      "warmingUp": "Warming up",
+      "credentials": "Credentials",
+      "liveCredential": "Live device credential",
+      "issuedAt": "Issued",
+      "revokedCount": "Revoked credentials",
+      "pairingPending": "Unused pairing code",
+      "expires": "expires {when}",
+      "quality": "Data quality (last 24 hours)",
+      "readings": "Readings",
+      "invalidGas": "Invalid gas readings",
+      "invalidEnv": "Invalid temperature/humidity",
+      "seqGaps": "Sequence gaps",
+      "clockFlags": "Clock warnings",
+      "actions": "Administrative actions",
+      "rotate": "Rotate device secret",
+      "rotateBody": "Issues a new device secret and revokes the old one. The device must be re-flashed with the new secret.",
+      "rotatePaired": "This device is paired to a household. A new secret stops it from sending telemetry until it is re-flashed: the household loses remote monitoring until then. Continue only for a compromised or replaced device.",
+      "secretOnce": "Copy the new secret now. It is shown only once and is not stored in readable form.",
+      "pairing": "Issue a new pairing code",
+      "pairingBody": "Replaces any unused code. Valid for 24 hours and usable once.",
+      "pairingIssued": "Pairing code (valid 24 hours, single use):",
+      "revoke": "Decommission device",
+      "revokeBody": "Only for unpaired devices. Revokes its credential and pairing codes; the device can no longer connect. This cannot be undone.",
+      "pairedNoRevoke": "Paired devices cannot be decommissioned here: that would stop a household's monitoring. The household administrator can release the device first.",
+      "noValve": "There is no platform-wide gas valve control. A shut-off can only be requested by a member of the household, for its own device.",
+      "done": "Done",
+      "cancel": "Cancel",
+      "confirm": "Confirm"
+    },
+    "an": {
+      "connectivity": "Device connectivity",
+      "incidents": "Incidents",
+      "firmware": "Firmware inventory",
+      "connExplain": "Fleet coverage is device-time weighted: total monitored device time divided by total measured device time, over whole IST hours after pairing. It is not an average of per-device percentages.",
+      "noHeartbeat": "Connectivity history is inferred from received telemetry. There is no separate heartbeat, network-latency or signal-strength history.",
+      "connVsMon": "Connected means readings arrived; monitored means both gas sensors were also valid. A device can be connected without valid gas monitoring.",
+      "pendingExplain": "Hours awaiting aggregation are shown as pending evidence, not as downtime.",
+      "fleetMonitored": "Fleet monitoring coverage",
+      "fleetConnected": "Fleet connection coverage",
+      "pending": "Pending evidence",
+      "measuredDevices": "Devices measured",
+      "repeated": "Devices with 3+ interruptions",
+      "dailyChart": "Daily fleet monitoring coverage",
+      "dailyExplain": "Monitored device time ÷ measured device time per IST day. Days without measured time have no bar.",
+      "distChart": "Devices by monitoring coverage",
+      "distExplain": "Number of devices in each coverage band for the period.",
+      "band": {
+        "99": "99 % or more",
+        "95": "95–99 %",
+        "80": "80–95 %",
+        "lt80": "Under 80 %",
+        "none": "No measured time"
+      },
+      "coveragePct": "Coverage",
+      "devicesUnit": "devices",
+      "pctUnit": "%",
+      "incExplain": "One incident is one alert record: repeated readings or notification attempts never add incidents. Figures below count real incidents outside demonstration households.",
+      "incDaily": "Recorded real incidents per day",
+      "incDailyExplain": "By severity. Days with no recorded incident show zero.",
+      "incType": "Real incidents by type",
+      "prov": "By data source",
+      "provReal": "Real",
+      "provTest": "Device test",
+      "provPractice": "Practice",
+      "provDemo": "Demonstration",
+      "activeNow": "Real incidents still active",
+      "ack": "Acknowledgement time (all households)",
+      "ackSuppressed": "Hidden: fewer than 5 incidents or fewer than 3 households in this period (small-cohort privacy rule).",
+      "ackMedian": "Median",
+      "ackP90": "90th percentile",
+      "ackSample": "{acked} of {n} incidents acknowledged · {hh} households",
+      "noForecast": "Incident counts describe what was recorded. They are not a household risk ranking and do not predict leaks.",
+      "fwExplain": "Firmware version last reported by each non-decommissioned device.",
+      "fwChart": "Devices per firmware version",
+      "fwUnknown": "Unknown (not reported)",
+      "fwConnected": "connected now",
+      "fwPolicy": "No version is labelled obsolete: the project has no authoritative compatibility policy yet, and the firmware does not report a protocol version.",
+      "devicesSeries": "Devices",
+      "incidentsUnit": "incidents"
+    },
+    "nt": {
+      "intro": "Health of the notification infrastructure. Endpoints, keys and recipients are never shown.",
+      "configured": "Web Push configured",
+      "notConfigured": "Web Push is not configured on this server (no VAPID keys). Alerts are recorded in the app; no push messages are attempted.",
+      "accepted": "Accepted by push service",
+      "failed": "Refused or failed",
+      "skipped": "Not attempted",
+      "attempts": "Push attempts",
+      "acceptedPct": "Acceptance rate",
+      "acceptNote": "Accepted means the push service took the message. It does not confirm delivery, display, or that a person saw it.",
+      "reasons": "Why messages were not attempted or failed",
+      "reason": {
+        "provider_error": "Push service error",
+        "not_configured": "Push not configured",
+        "no_subscription": "No subscription on the account",
+        "disabled": "Turned off by the user",
+        "practice": "Practice alert (owner only)",
+        "other": "Other"
+      },
+      "subs": "Subscriptions",
+      "subActive": "Active subscriptions",
+      "subAccounts": "Accounts with an active subscription",
+      "subRetrying": "Active, retrying after failures",
+      "subRevokedFail": "Removed after failures or expiry",
+      "subRevokedOther": "Removed by sign-out, leaving or user choice",
+      "lastAcceptance": "Last provider acceptance",
+      "daily": "Push outcomes per day",
+      "dailyExplain": "Accepted, refused/failed and not attempted, per IST day.",
+      "inApp": "In-app alert records",
+      "noSend": "No notification is sent from this page."
+    },
+    "rs": {
+      "intro": "Availability, consent and quality of research data. No model training happens here.",
+      "consentRule": "Eligible: households whose administrator has given research consent, that are not archived and not demonstration households. Consent is checked when a dataset is generated; withdrawing it excludes the household from every later export.",
+      "consenting": "Consenting households",
+      "notConsenting": "Not consenting",
+      "archived": "Archived (excluded)",
+      "demonstration": "Demonstration (synthetic, excluded)",
+      "composition": "Readings by source in this period",
+      "compExplain": "From hourly summaries of complete, processed hours. Only the first bar is research evidence.",
+      "src": {
+        "eligible": "Eligible physical",
+        "deviceTest": "Device test (excluded)",
+        "notEligible": "Not consented or archived",
+        "demo": "Demonstration (synthetic)",
+        "lab": "Lab devices (no household)",
+        "practice": "Practice simulation"
+      },
+      "quality": "Quality of eligible data",
+      "validGas": "Both gas sensors valid",
+      "validEnv": "Valid temperature",
+      "deviceTestShare": "Device-test readings",
+      "devices": "Devices",
+      "hours": "Hours with data",
+      "span": "Time span",
+      "pending": "{n, plural, one {# hour} other {# hours}} in this period await aggregation and are not counted yet.",
+      "export": "Export a research dataset",
+      "purpose": "Purpose of this export",
+      "purposeHint": "Required (10 to 300 characters). Recorded with the export.",
+      "exportBtn": "Generate CSV",
+      "exportNote": "Hourly summaries only, from consenting households, with a new random device key for every export. Hours containing device-test readings are excluded. No names, emails, household or device identifiers.",
+      "history": "Export history",
+      "col": {
+        "when": "Generated",
+        "dataset": "Dataset",
+        "purpose": "Purpose",
+        "rows": "Rows",
+        "range": "Period"
+      },
+      "noExports": "No research exports yet.",
+      "reid": "Removing names does not make data anonymous. Hour-level timing and usage patterns can still identify a home when combined with other knowledge. Share exports only under an approved research protocol.",
+      "noSim": "Simulated and practice data are never treated as experimental evidence. No accuracy claims are made from these data."
+    },
+    "act": {
+      "intro": "Platform operational events. Household activity and personal sign-in history stay private to each household.",
+      "cat": {
+        "all": "All platform events",
+        "platform": "Platform actions",
+        "devices": "Device provisioning",
+        "maintenance": "Maintenance and retention",
+        "denied": "Refused requests"
+      },
+      "from": "From",
+      "to": "To",
+      "searchLabel": "Event code contains",
+      "col": {
+        "when": "When",
+        "event": "Event",
+        "actor": "Actor",
+        "result": "Result",
+        "details": "Details"
+      },
+      "ok": "Completed",
+      "rejected": "Refused",
+      "you": "You",
+      "system": "System",
+      "device": "Device",
+      "empty": "No platform events match these filters.",
+      "more": "Older events",
+      "appendOnly": "Records are append-only for the application roles. A database superuser could still alter them: this is not cryptographic tamper-proofing."
+    },
+    "rp": {
+      "intro": "Printable operational report and aggregate CSV exports for the selected period.",
+      "print": "Open the printable platform report",
+      "printHint": "A4 layout; use the browser's Print or Save as PDF.",
+      "csv": "CSV exports (aggregate data)",
+      "csvNote": "Each file covers the selected period, contains no names, emails, secrets or individual households' sensor values, and is recorded in the platform activity log.",
+      "ds": {
+        "devices": {
+          "t": "Device fleet",
+          "d": "Serial, type, state, firmware, last contact, connectivity and last reported sensor validity."
+        },
+        "firmware": {
+          "t": "Firmware inventory",
+          "d": "Devices per firmware version and type."
+        },
+        "incidents": {
+          "t": "Incidents per day",
+          "d": "Counts per IST day by provenance and severity."
+        },
+        "notifications": {
+          "t": "Notification outcomes per day",
+          "d": "Push accepted, failed and not attempted."
+        },
+        "coverage": {
+          "t": "Fleet coverage per day",
+          "d": "Measured, connected, monitored and pending device time."
+        },
+        "households": {
+          "t": "Household registry",
+          "d": "Anonymous reference, lifecycle, counts and device status."
+        }
+      },
+      "download": "Download CSV"
+    },
+    "pr": {
+      "title": "Platform operational report",
+      "generated": "Generated {time}",
+      "classification": "Data classification",
+      "classText": "Real records outside demonstration households; demonstration, practice and device-test records are reported separately.",
+      "summary": "Executive summary",
+      "fleet": "Device fleet",
+      "dbm": "Database and maintenance",
+      "research": "Research data",
+      "limits": "Limitations",
+      "limit": {
+        "proto": "Academic prototype; not certified gas-safety equipment. These figures cannot establish that any home is safe.",
+        "hardware": "ESP32 hardware, the physical valve, real email and real Web Push have not been verified in live operation.",
+        "heartbeat": "Connectivity is inferred from received telemetry; there is no separate heartbeat history.",
+        "push": "Push 'accepted' is acceptance by the push service, not confirmed delivery or human receipt.",
+        "demo": "Demonstration households contain synthetic data and are excluded from the main figures.",
+        "tenancyShared": "Tenancy mode on this server: shared. Households share one PostgreSQL database, separated by row-level security; the optional one-database-per-household mode is not active.",
+        "tenancyDatabase": "Tenancy mode on this server: one database per household. Each household's records are in its own PostgreSQL database; this report is built from the synchronised summaries in the central control plane.",
+        "pending": "Hours awaiting aggregation are excluded from coverage figures."
+      },
+      "printBtn": "Print or save as PDF",
+      "backBtn": "Back to reports",
+      "page": "Jaagruthi Kaavalu · platform report"
+    },
+    "hl": {
+      "db": "Database",
+      "reachable": "Connection",
+      "ok": "Reachable",
+      "down": "Unreachable",
+      "latency": "Query response (measured now)",
+      "size": "Database size (measured)",
+      "migrations": "Applied migrations",
+      "latestMigration": "Latest migration",
+      "server": "PostgreSQL version",
+      "identity": "Runtime connection role",
+      "restricted": "Restricted (no superuser, no BYPASSRLS)",
+      "privileged": "Privileged: switch the application to the restricted jk_app login",
+      "rollups": "Hourly summaries and maintenance",
+      "readyDirty": "Completed hours awaiting aggregation",
+      "dirtyTotal": "All pending marks (including the current hour)",
+      "oldest": "Oldest waiting hour",
+      "lastSuccess": "Last successful aggregation",
+      "backfill": "Historical backfill",
+      "backfillDone": "Complete",
+      "backfillPending": "Pending from {when}",
+      "purgedBefore": "Raw readings may be deleted before",
+      "runs": "Recent maintenance runs",
+      "runCol": {
+        "task": "Task",
+        "status": "Result",
+        "started": "Started",
+        "items": "Items"
+      },
+      "howTo": "Maintenance runs outside the web application, as the restricted jk_worker login:",
+      "app": "Application",
+      "version": "Version",
+      "build": "Build",
+      "uptime": "Process uptime (this server process)",
+      "uptimeNote": "Process uptime is not platform availability. No historical availability is recorded, so none is shown.",
+      "authMode": "Authentication mode",
+      "push": "Web Push",
+      "cron": "Scheduled offline check secret",
+      "rollupsMode": "Analytics source",
+      "rollupsOn": "Hourly summaries + raw",
+      "rollupsOff": "Raw readings only",
+      "configured": "Configured",
+      "notConfigured": "Not configured",
+      "storage": "Storage",
+      "table": "Table",
+      "bytes": "Size (measured)",
+      "rows": "Rows (planner estimate)",
+      "retention": "Data retention",
+      "rawDays": "Raw readings: {days} days, and only after their hour is summarised",
+      "rollupDays": "Hourly summaries: 400 days",
+      "auditDays": "Audit records: 365 days (minimum 180)",
+      "sessionsKept": "Readings of lab sessions marked 'keep full resolution' are kept",
+      "retentionNote": "The button runs the guarded purge: raw readings whose hour is not yet summarised are never deleted."
+    },
+    "task": {
+      "rollup": "Aggregation",
+      "backfill": "Backfill",
+      "reprocess": "Reprocess",
+      "retention": "Retention",
+      "validate": "Validation"
+    },
+    "runStatus": {
+      "running": "Running",
+      "ok": "Completed",
+      "failed": "Failed",
+      "dry_run": "Dry run"
+    },
+    "tn": {
+      "title": "Household databases",
+      "explain": "Each household's private data lives in its own PostgreSQL database on this same server (not a separate server). This section shows states and counts only: no database names, logins or connection details.",
+      "mode": "Tenancy mode",
+      "modeShared": "Shared database (all households in one database)",
+      "modeDatabase": "One database per household",
+      "modeMismatch": "This server is configured for '{configured}' but the control database records '{recorded}': household pages answer 'temporarily unavailable' until they match.",
+      "registry": "Household databases by state",
+      "status": {
+        "pending": "Waiting",
+        "provisioning": "Being created",
+        "ready": "Ready",
+        "failed": "Failed",
+        "retry_scheduled": "Retry scheduled",
+        "upgrade_required": "Upgrade needed",
+        "archived": "Archived",
+        "unregistered": "Not registered",
+        "applying_schema": "Applying schema",
+        "validating": "Being checked"
+      },
+      "jobs": "Open jobs",
+      "noJobs": "No open jobs",
+      "oldestJob": "Oldest waiting job",
+      "sync": "Platform figures synchronised",
+      "fresh": "Up to date",
+      "stale": "Out of date",
+      "missing": "Never synchronised",
+      "lastSync": "Last synchronisation",
+      "oldestSync": "Oldest synchronisation",
+      "storage": "Storage of household databases",
+      "total": "Total",
+      "largest": "Largest",
+      "count": "Databases",
+      "pools": "Connection pools (this web server process)",
+      "cached": "Pools open",
+      "inFlight": "Transactions in progress",
+      "saturation": "Times the limit was reached",
+      "failures": "Connection failures",
+      "backoff": "Households waiting after a failure",
+      "limits": "Limits: {perTenant} connections per household, {maxPools} pools, {globalMax} transactions at a time",
+      "keys": "Credential encryption keys in use",
+      "table": "Households (reference only)",
+      "col": {
+        "ref": "Reference",
+        "status": "State",
+        "schema": "Schema version",
+        "sync": "Synchronised",
+        "size": "Size",
+        "failures": "Failures"
+      },
+      "howTo": "Operator commands (run on the server in PowerShell, from the project folder):",
+      "sharedNote": "Shared mode: there are no household databases. Converting existing households needs the legacy migration procedure and the owner's approval."
+    }
+  },
+  "p5": {
+    "prov": {
+      "physical": "Physical device",
+      "device_test": "Device test",
+      "practice": "Practice",
+      "demonstration": "Demonstration data"
+    },
+    "home": {
+      "leaveFirst": "If you smell gas, leave first. Do not wait for this app or for the shut-off.",
+      "emergencyActions": "Emergency actions",
+      "deviceOverview": "Device overview",
+      "lastContact": "Last device contact",
+      "lastValidGas": "Last valid gas reading",
+      "noValidGas": "No valid gas reading yet",
+      "lastRefresh": "This phone last refreshed",
+      "valveReport": "Gas supply (last report)",
+      "freshnessNote": "These times are different things: a device can be in contact while its gas sensors give invalid readings.",
+      "readiness": "Household readiness",
+      "members": "{count, plural, one {# member} other {# members}}",
+      "pushReady": "{ready} of {total} have alerts registered",
+      "pushReadyNote": "Registered does not guarantee that a notification arrives.",
+      "checklist": "Your checklist: {done} of {total}",
+      "practiceDone": "You have completed a practice scenario",
+      "practiceNotDone": "You have not completed a practice scenario",
+      "nextSteps": "Suggested next steps",
+      "latestIncident": "Latest important incident",
+      "openIncident": "Open details",
+      "stillRecorded": "This urgent warning is still recorded as unresolved. This phone cannot refresh, so newer information may exist.",
+      "practiceNotReal": "Practice: simulated readings, not your real gas supply.",
+      "notLive": "Not live"
+    },
+    "rec": {
+      "urgent_incident": {
+        "t": "Follow the safety steps now",
+        "d": "An urgent gas warning is recorded and not resolved."
+      },
+      "shutoff_not_completed": {
+        "t": "Do not assume the gas is off",
+        "d": "The last shut-off request did not complete."
+      },
+      "cannot_refresh": {
+        "t": "This phone cannot refresh",
+        "d": "The status shown may be out of date. The offline safety guide still works."
+      },
+      "household_db_unavailable": {
+        "t": "Household data unavailable",
+        "d": "The service cannot read your household's data right now. Try again shortly."
+      },
+      "no_device": {
+        "t": "No device connected",
+        "d": "Nothing is being monitored until a device is paired."
+      },
+      "device_offline": {
+        "t": "The device stopped reporting",
+        "d": "No contact recently. No connection does not mean there is no gas problem."
+      },
+      "no_valid_readings": {
+        "t": "No usable gas readings",
+        "d": "The device is not sending readings the app can use."
+      },
+      "sensor_fault": {
+        "t": "A gas sensor reports a problem",
+        "d": "Readings from that sensor cannot be trusted until it is checked."
+      },
+      "warming_up": {
+        "t": "Sensors are warming up",
+        "d": "Readings become reliable a few minutes after power-on."
+      },
+      "valve_stale": {
+        "t": "Gas supply report is old",
+        "d": "The last valve report came before the device went quiet."
+      },
+      "push_unconfigured": {
+        "t": "Push alerts are not set up on this server",
+        "d": "Alerts still appear inside the app. Ask your administrator."
+      },
+      "browser_notifications_off": {
+        "t": "Alerts are off on this browser",
+        "d": "Turn them on in Profile so warnings can reach you when the app is closed."
+      },
+      "members_without_push": {
+        "t": "Some members have no alerts registered",
+        "d": "{count, plural, one {# member has} other {# members have}} no browser registered for alerts."
+      },
+      "repeated_interruptions": {
+        "t": "Monitoring was interrupted repeatedly",
+        "d": "{count} offline periods recorded in the last 7 days."
+      },
+      "checklist_incomplete": {
+        "t": "Finish your preparedness checklist",
+        "d": "{done} of {total} items done."
+      },
+      "no_practice": {
+        "t": "Try a practice scenario",
+        "d": "Practise what to do, with nothing real involved."
+      },
+      "go": "Open"
+    },
+    "cmd": {
+      "title": "Shut-off request",
+      "idle": "No shut-off request sent",
+      "submitting": "Sending the request…",
+      "accepted": "Request accepted by the server",
+      "waiting_device": "Waiting for the device to collect the request",
+      "delivered": "The device received the request",
+      "device_reported": "The device reported that it carried out the request",
+      "failed": "The device reported that the shut-off failed",
+      "expired": "The request expired: the device did not collect it in time",
+      "unconfirmed": "The device received the request but never confirmed the result",
+      "not_sent_offline": "Not sent: this phone has no connection. Nothing was saved to send later.",
+      "unverified": "There is no valve position sensor. A device report does not prove the gas is physically off. Close the cylinder regulator by hand only if it is safe.",
+      "simulated": "This device operates its valve in simulation only. No real gas supply is controlled.",
+      "notInstalled": "This prototype has no installed valve control: a request is recorded but cannot close a real valve.",
+      "failedAction": "Do not assume the gas is off. Follow the safety steps and call 1906 from outside.",
+      "requestedAt": "Requested {time}",
+      "inProgress": "A request is already in progress. Pressing again will not send a second one.",
+      "noDevice": "No device is connected, so no request can be sent.",
+      "stepDone": "done",
+      "stepNow": "current step",
+      "stepPending": "not yet"
+    },
+    "em": {
+      "leaveFirst": "If you smell gas, leave the area first. You do not need to finish anything in this app.",
+      "practiceTitle": "Practice: possible gas leak",
+      "practiceBody": "This is a practice incident on the virtual device. No real gas is involved.",
+      "evidence": "Recorded by {device}. The app shows what the device reported; it cannot see your kitchen.",
+      "monitoring": "Monitoring now",
+      "monitoringOk": "Device is reporting",
+      "monitoringLost": "Device not reporting. The warning stays open until it is resolved.",
+      "monitoringUnknown": "Unknown: this phone cannot refresh",
+      "respondTitle": "Let your family know (optional)",
+      "respondHint": "Only when you are safe. These are self-reported and do not contact anyone.",
+      "summary": "{acked} seen · {outside} outside · {assistance} need assistance",
+      "yourStatus": "Your status: {status}",
+      "ackMeaning": "\"Seen\" only records that you saw this alert. It does not mean the leak has stopped, the gas is off or anyone is safe.",
+      "call": "Call 1906 (LPG emergency)",
+      "callNote": "Call only after you are outside.",
+      "details": "Incident details and timeline",
+      "hide": "Hide this screen (a red banner stays)",
+      "respondFailed": "Could not record your response. Check your connection and try again."
+    },
+    "resp": {
+      "none": "No response yet",
+      "acknowledged": "Seen",
+      "outside": "Outside / away (self-reported)",
+      "needs_assistance": "Needs assistance (self-reported)"
+    },
+    "act": {
+      "acknowledged": "I have seen this",
+      "outside": "I am outside / away",
+      "needs_assistance": "I need assistance"
+    },
+    "alerts": {
+      "filters": {
+        "all": "All",
+        "urgent": "Urgent",
+        "warnings": "Warnings",
+        "device": "Device",
+        "resolved": "Resolved",
+        "practice": "Practice"
+      },
+      "filterLabel": "Show",
+      "notSeen": "Not yet seen by you",
+      "details": "Details and timeline",
+      "loadMore": "Show more",
+      "emptyFilter": "Nothing in this category.",
+      "inAppAlways": "Alerts always appear here, even when push notifications are off or blocked.",
+      "seenVsEnded": "Seen is not the same as ended: an alert ends only when the device or system records it as resolved. Clearing nothing here deletes history.",
+      "ackFailed": "Could not mark as seen. Check your connection and try again.",
+      "updated": "Updated {time}"
+    },
+    "incident": {
+      "back": "All alerts",
+      "unresolved": "Unresolved",
+      "resolved": "Resolved",
+      "started": "Started",
+      "ended": "Resolved",
+      "device": "Device",
+      "firstAck": "First seen by a family member",
+      "noneAck": "Not yet seen by anyone",
+      "family": "Family responses",
+      "familyNote": "Each person reports their own status. \"Outside\" does not prove where someone is, and \"Needs assistance\" does not contact emergency services.",
+      "you": "(you)",
+      "timeline": "Recorded timeline",
+      "timelineNote": "Only events stored by the system are shown. A gap means nothing was recorded, not that nothing happened.",
+      "scopeMine": "Notification records: yours only.",
+      "scopeHousehold": "Notification records: whole household.",
+      "technical": "Technical details",
+      "deviceKind": "Device type",
+      "incidentId": "Reference",
+      "notFound": "This incident was not found in your household.",
+      "someone": "A former member",
+      "ev": {
+        "started": "{type} recorded",
+        "resolved": "Recorded as resolved",
+        "device_lost": "Device stopped reporting",
+        "device_back": "Device reporting again",
+        "notified_in_app": "In-app alert recorded for {count, plural, one {# person} other {# people}}",
+        "push": "Push notification {status} ({count})",
+        "acknowledged": "{who} saw the alert",
+        "response": "{who}: {status}",
+        "command_requested": "Shut-off requested by {who}",
+        "command_delivered": "The device received the shut-off request",
+        "command_reported": "The device reported carrying out the request (not physically verified)",
+        "command_failed": "The device reported that the shut-off failed",
+        "command_expired": "The shut-off request expired",
+        "command_unconfirmed": "The device did not confirm the result"
+      },
+      "push": {
+        "sent": "accepted by the push service",
+        "queued": "waiting to retry",
+        "failed": "not delivered",
+        "skipped": "not attempted"
+      }
+    },
+    "history": {
+      "category": {
+        "all": "All types",
+        "leak": "Gas warnings",
+        "device": "Device",
+        "sensor": "Sensors"
+      },
+      "source": {
+        "all": "All sources",
+        "real": "Real device",
+        "practice": "Practice"
+      },
+      "filters": "Filters",
+      "summaryTitle": "Last 7 days at a glance",
+      "incidents": "{count, plural, =0 {No incidents recorded} one {# incident recorded} other {# incidents recorded}}",
+      "practiceIncidents": "{count, plural, =0 {none in practice} one {plus # in practice} other {plus # in practice}}",
+      "interruptions": "{count, plural, =0 {No monitoring interruptions recorded} one {# monitoring interruption recorded} other {# monitoring interruptions recorded}}",
+      "unseen": "{count, plural, =0 {No active alert waiting for you} one {# active alert not yet seen by you} other {# active alerts not yet seen by you}}",
+      "lastContact": "Last device contact: {time}",
+      "noContact": "No device contact recorded",
+      "lastPractice": "You completed {count, plural, one {# practice scenario} other {# practice scenarios}}",
+      "noPractice": "You have not completed a practice scenario",
+      "summaryNote": "Zero recorded incidents does not mean there was no leak: the device can only report what its sensors detect while it is powered and connected.",
+      "open": "Open"
+    },
+    "help": {
+      "leaveFirstTitle": "Leave first",
+      "leaveFirst": "Do not stay inside to use this app, check the sensor or wait for the shut-off. Get everyone out, then call for help from outside.",
+      "sourcesTitle": "Where this guidance comes from",
+      "sources": "The steps summarise consumer LPG safety guidance from the Ministry of Petroleum and Natural Gas and the public-sector oil companies (IndianOil, Bharat Gas, HP Gas). 1906 is the 24x7 LPG emergency helpline launched by the Ministry on 1 January 2016. 112 is India's single emergency number (Emergency Response Support System), which also connects police, fire and ambulance; 101 (fire) and 108 (ambulance; in Karnataka, Arogya Kavacha) still work. Reviewed December 2026.",
+      "limitsTitle": "What this prototype can and cannot do",
+      "limits": [
+        "It is an engineering student prototype, not certified gas-safety equipment.",
+        "It can only report what its sensors measure while it is powered and connected. No warning does not mean no leak.",
+        "A shut-off request may not reach the device, and no sensor confirms the valve position.",
+        "Push notifications can be delayed or hidden by the phone, browser, silent mode, Focus or battery saver.",
+        "Use certified LPG equipment, follow the safety steps and have installations checked by your distributor."
+      ],
+      "shutoffMeaningTitle": "A shut-off request is not the same as gas being off",
+      "shutoffMeaning": "Pressing shut-off sends a request. The device may receive it and report that it acted, but the app cannot see the valve. Only closing the cylinder regulator yourself, when it is safe, or a check by your distributor confirms the gas is off.",
+      "checklistTitle": "Preparedness checklist",
+      "checklistNote": "Your personal learning list. It is not a safety certificate, an inspection or a readiness score.",
+      "checklistProgress": "{done} of {total} done",
+      "checklistReset": "Clear my checklist",
+      "checklistSaveFailed": "Could not save. Check your connection and try again.",
+      "markDone": "Mark as done",
+      "done": "Done",
+      "review": "Review",
+      "checklist": {
+        "contacts": {
+          "t": "Know the emergency numbers",
+          "d": "1906 for LPG emergencies, 112 for police, fire and ambulance."
+        },
+        "leak_steps": {
+          "t": "Read what to do in a suspected leak",
+          "d": "The steps at the top of this page."
+        },
+        "leave_safely": {
+          "t": "Know how everyone leaves the house",
+          "d": "Agree how you would get everyone, including children, older people and pets, outside quickly."
+        },
+        "limitations": {
+          "t": "Understand what the prototype cannot do",
+          "d": "It is not certified and cannot see the valve or guarantee warnings."
+        },
+        "family_app": {
+          "t": "Make sure family members can open the app",
+          "d": "Each member signs in with their own account on their own phone."
+        },
+        "notifications": {
+          "t": "Check notifications on your phone",
+          "d": "Allow alerts in Profile and know that phones can delay them."
+        },
+        "practice": {
+          "t": "Complete a practice scenario",
+          "d": "Practise with nothing real involved."
+        },
+        "shutoff_meaning": {
+          "t": "Know what a shut-off request means",
+          "d": "A request or a device report does not prove the gas is off."
+        }
+      },
+      "practiceTitle2": "Practise emergencies safely",
+      "practiceBody2": "Six short guided scenarios. Nothing real is controlled, sent or called.",
+      "openPractice": "Open practice",
+      "offlineGuideTitle": "Offline safety guide",
+      "offlineReady": "Saved on this phone: the safety steps open even without internet, in English, Kannada and Hindi.",
+      "offlineNotReady": "Not saved on this phone yet. It is saved automatically when the app runs with internet (not in development mode).",
+      "offlineUnsupported": "This browser cannot save pages for offline use.",
+      "offlineOpen": "Open offline guide"
+    },
+    "practice": {
+      "banner": "Practice mode: nothing here is real. No device, notification or phone call is used.",
+      "guidedTitle": "Guided scenarios",
+      "virtualTitle": "Virtual device practice",
+      "start": "Start",
+      "replay": "Practise again",
+      "exit": "Exit practice",
+      "finish": "Finish",
+      "step": "Step {n} of {total}",
+      "completed": "Completed",
+      "notCompleted": "Not yet",
+      "situation": "What you see",
+      "decide": "What would you do?",
+      "learn": "What to remember",
+      "best": "Good choice.",
+      "other": "Think again.",
+      "chooseFirst": "Choose an answer to see feedback.",
+      "doneTitle": "Scenario complete",
+      "doneBody": "Saved for your own reference. It is not a safety certificate.",
+      "saveFailed": "Your completion could not be saved, but you can still practise.",
+      "genuineInterrupt": "A real alert is active. Practice is paused: follow the real emergency screen.",
+      "callDisabled": "In practice, calls are not placed.",
+      "simulatedScreen": "Simulated screen (fictional)",
+      "familyFictional": "Family responses (fictional names)",
+      "pushDenied": "Notifications blocked on this phone (simulated)",
+      "sc": {
+        "disconnected": {
+          "title": "The device stops reporting",
+          "intro": "Learn what \"Device offline\" means and why it is not good news.",
+          "situation": "Home shows \"Device offline\". The last contact was 42 minutes ago. There is no gas warning on screen.",
+          "question": "What does this tell you?",
+          "a": "Everything is fine: there is no warning.",
+          "b": "The app cannot currently tell whether there is a gas problem.",
+          "c": "The gas has been shut off automatically.",
+          "fa": "No warning appears because no readings arrive. Missing readings are not good news.",
+          "fb": "Right. While the device is not reporting, nothing is being monitored by the app. Rely on your senses and the safety steps, and ask your administrator to check the device.",
+          "fc": "Nothing in the app says that. A device going quiet does not close the gas.",
+          "learn": "No connection does not prove there is no gas problem. Stale readings are shown with their age; never treat them as current."
+        },
+        "sensor_warning": {
+          "title": "A sensor reports a problem",
+          "intro": "See how a sensor fault is shown and what to do.",
+          "situation": "Home shows \"Sensor problem\". The device is connected, but a gas sensor gives invalid readings.",
+          "question": "What is the best next step?",
+          "a": "Open the alert, mark it as seen, and ask the administrator to check the device. Follow the safety steps if you smell gas.",
+          "b": "Open the device and adjust the sensor yourself.",
+          "c": "Ignore it because the device is connected.",
+          "fa": "Right. Seeing the alert tells your family you know about it. Checking hardware is a job for the administrator or a qualified person.",
+          "fb": "Do not open or repair the device or any LPG equipment yourself.",
+          "fc": "A connected device with an invalid sensor is not monitoring that gas reliably.",
+          "learn": "\"Seen\" records that you saw the alert. It does not fix or resolve anything."
+        },
+        "urgent": {
+          "title": "An urgent possible leak",
+          "intro": "Walk through the emergency screen calmly.",
+          "situation": "The red emergency screen appears: \"Possible gas leak\". A shut-off request is waiting for the device.",
+          "question": "What comes first?",
+          "a": "Stay in the kitchen and wait until the app says the valve closed.",
+          "b": "Tap every button in the app before doing anything else.",
+          "c": "Follow the safety steps: no switches or flames, close the regulator if safe, open windows, get everyone out, then call 1906 from outside.",
+          "fa": "Never wait inside for the app. The request may not reach the device, and the app cannot see the valve.",
+          "fb": "The app is optional in an emergency. People come first.",
+          "fc": "Right. The app can help you remember the steps, but your safety does not depend on it.",
+          "learn": "Leave first. A shut-off request is only a request, and the app is a supplement, not a safety system."
+        },
+        "push_unavailable": {
+          "title": "Notifications do not arrive",
+          "intro": "Understand in-app alerts and push limits.",
+          "situation": "Your profile shows that notifications are blocked on this phone.",
+          "question": "What is true?",
+          "a": "You will never see any alert.",
+          "b": "Alerts still appear inside the app; to receive push notifications, allow them in the browser settings and register again in Profile.",
+          "c": "Push notifications are guaranteed once allowed.",
+          "fa": "Alerts are always recorded in the app's Alerts page, even without push.",
+          "fb": "Right. Push is a convenience. Phones can still delay or hide notifications in silent mode or battery saver.",
+          "fc": "No. Push delivery is best-effort and can be delayed or hidden by the phone.",
+          "learn": "In-app alerts work without push. Push permission is set per browser and can be blocked by the phone."
+        },
+        "shutoff_failed": {
+          "title": "A shut-off request fails",
+          "intro": "See why a request is not the same as gas being off.",
+          "situation": "A possible leak is open. The device is offline and the shut-off request shows \"expired\".",
+          "question": "What should you assume?",
+          "a": "The gas may still be on. Follow the safety steps and call 1906 from outside.",
+          "b": "The gas is off because you pressed the button.",
+          "c": "Press the button repeatedly until it works.",
+          "fa": "Right. An expired request never reached the device. Physical closure cannot be assumed.",
+          "fb": "Pressing sends a request only. Here it was never collected by the device.",
+          "fc": "Repeated presses do not send more requests, and waiting inside is unsafe.",
+          "learn": "Failed, expired or unconfirmed requests mean the gas may still be on."
+        },
+        "family": {
+          "title": "Coordinating with family",
+          "intro": "See how self-reported responses help a household coordinate.",
+          "situation": "During an incident, Asha reports \"Outside\", Ravi has seen the alert, and Meena has not responded.",
+          "question": "What can you conclude?",
+          "a": "Asha is definitely outside, because the app knows her location.",
+          "b": "Asha says she is outside; Meena may not know yet, so try to reach her once you are safe.",
+          "c": "Everyone is safe because the alert was seen.",
+          "fa": "The app does not track locations. \"Outside\" is what Asha reported.",
+          "fb": "Right. Responses are self-reported. A missing response is a reason to check on someone, safely.",
+          "fc": "\"Seen\" only means the alert was seen.",
+          "learn": "Family responses are optional and self-reported. They never replace evacuation or calling for help."
+        }
+      }
+    },
+    "profile": {
+      "accessibility": "Accessibility",
+      "reducedMotion": "Reduce motion",
+      "privacy": "Privacy",
+      "privacyItems": [
+        "Your household sees your name, when you saw an alert and your self-reported incident responses. System administrators do not see family responses.",
+        "No location is collected. The app never tracks where family members are.",
+        "Research data sharing is decided by your household administrator. Only hourly sensor summaries can be shared, never names or responses."
+      ],
+      "app": "App",
+      "signOutNote": "Signing out also turns off alerts on this browser.",
+      "push": {
+        "browser": "This browser",
+        "browserYes": "Supports push notifications",
+        "browserNo": "Does not support push notifications",
+        "permission": "Permission",
+        "perm": {
+          "default": "Not asked yet",
+          "granted": "Allowed",
+          "denied": "Blocked",
+          "unsupported": "Not available"
+        },
+        "server": "Server",
+        "serverYes": "Push is configured",
+        "serverNo": "Not configured (alerts still appear in the app)",
+        "here": "Registration",
+        "hereYes": "This browser is registered for alerts",
+        "hereNo": "This browser is not registered",
+        "accountSubs": "{count, plural, =0 {No browsers registered on your account} one {# browser registered on your account} other {# browsers registered on your account}}",
+        "lastAccepted": "Last notification accepted by the push service: {time}",
+        "enable": "Allow alerts on this browser",
+        "retry": "Register again",
+        "disable": "Turn off alerts on this browser",
+        "disabled": "Alerts turned off on this browser.",
+        "test": "Send a test notification",
+        "testSent": "{count, plural, one {Accepted by the push service for # browser.} other {Accepted by the push service for # browsers.}} Your phone may still delay or hide it.",
+        "testNone": "No registered browser accepted the test.",
+        "testUnconfigured": "Push is not configured on this server.",
+        "dismissed": "The permission prompt was closed. You can try again.",
+        "deniedHelp": "Notifications are blocked for this site. Allow them in your browser's site settings, then register again.",
+        "noSw": "The app's background service is not available here (for example in a private window or in development mode).",
+        "offline": "You are offline. Try again when connected.",
+        "limits": "Notifications are best-effort: phones can delay or hide them in silent mode, Do Not Disturb, Focus or battery saver. Alerts always appear inside the app.",
+        "categories": "Which notifications",
+        "account": "Push alerts for my account",
+        "critical": "Gas warnings and sensor problems are always sent while alerts are on.",
+        "info": "Room-sensor notices",
+        "connectivity": "Device offline and power notices"
+      },
+      "install": {
+        "title": "Install the app",
+        "installed": "Installed: you are using the app from your home screen.",
+        "button": "Install app",
+        "android": "In Chrome: open the menu (⋮), then Install app or Add to Home screen.",
+        "ios": "On iPhone or iPad in Safari: tap Share, then Add to Home Screen.",
+        "other": "This browser does not offer installation here. Try Chrome on Android or Safari on iPhone.",
+        "accepted": "Installation started.",
+        "dismissed": "Installation cancelled."
+      }
+    },
+    "offline": {
+      "title": "Offline safety guide",
+      "noLive": "Live monitoring is not available while this phone is offline. This page cannot show your device's status.",
+      "retry": "Try to reconnect",
+      "language": "Language"
+    },
+    "manage": {
+      "readinessTitle": "Household readiness",
+      "readinessNote": "Counts only. Registered alerts do not guarantee delivery; checklists and practice are learning progress, not certification.",
+      "members": "Members",
+      "withPush": "With alerts registered",
+      "checklistComplete": "Finished the checklist",
+      "practised": "Completed a practice",
+      "coordTitle": "Recent incident coordination",
+      "coordNone": "No genuine incidents in the last 30 days.",
+      "coordAcks": "{count, plural, =0 {not seen by anyone} one {seen by # person} other {seen by # people}}",
+      "coordFirst": "first seen after {minutes, plural, =0 {less than a minute} one {# minute} other {# minutes}}",
+      "coordResponses": "{outside} outside · {assistance} need assistance (self-reported)",
+      "coordPush": "push: {sent} accepted · {failed} not delivered · {skipped} not attempted"
+    },
+    "plat": {
+      "title": "Safety readiness (platform totals)",
+      "note": "Platform-wide counts only. No household, person, endpoint or family response is shown. Counts below 5 are hidden.",
+      "usersWithPush": "People with alerts registered",
+      "subscriptions": "Registered browsers",
+      "usersPractised": "People who completed a practice",
+      "completions": "Practice completions",
+      "checklistStarted": "People who started the checklist",
+      "small": "fewer than 5"
+    }
+  },
+  "p51": {
+    "tenant": {
+      "preparing": {
+        "title": "Your household is being set up",
+        "body": "Your household's own database is being prepared. This usually takes less than a minute while the maintenance service is running. If it takes much longer, ask the platform administrator to check the household database service."
+      },
+      "upgrade": {
+        "title": "Household data is being upgraded",
+        "body": "Your household's database needs an upgrade before it can be used. Your data is kept. Try again shortly; if this continues, ask the platform administrator."
+      },
+      "noStatus": "Monitoring status cannot be shown until your household's data can be read. This is not an all-clear.",
+      "autoRefresh": "This page checks again every few seconds."
+    }
+  },
+  "live": {
+    "title": "Live hardware dashboard",
+    "subtitle": "Readings and indicator states reported by your physical sensor unit, updated every few seconds.",
+    "loading": "Loading live readings…",
+    "physical": "Physical device",
+    "virtual": "Virtual practice device",
+    "state": {
+      "connected": "Connected",
+      "initializing": "Initializing",
+      "disconnected": "Disconnected",
+      "never": "No readings yet"
+    },
+    "lastTelemetry": "Last telemetry",
+    "systemStatus": "System status",
+    "firmware": "Firmware",
+    "notReported": "Not reported",
+    "secondsAgo": "{seconds} s ago",
+    "unavailableTitle": "Monitoring unavailable",
+    "unavailableBody": "No reading has arrived from the sensor unit for {seconds} seconds. The values below are the last reported ones, and the indicators are shown as unknown.",
+    "neverBody": "The physical device has not sent any readings yet. Start the USB bridge on the laptop connected to the ESP32.",
+    "appOffline": "Cannot reach the server. The values below are the last received ones and may be out of date.",
+    "noPhysicalTitle": "No physical device paired",
+    "noPhysicalBody": "Live hardware monitoring needs a paired physical sensor unit. Practice data from the virtual device is never shown here.",
+    "virtualOnly": "This household has only a virtual practice device ({serial}).",
+    "pairDevice": "Pair a device",
+    "alarmTitle": "Gas alarm reported",
+    "alarmBody": "Leave the kitchen area first. Do not switch electrical items on or off. Follow the emergency steps.",
+    "simAlarm": "Test mode: the firmware simulation is on (red LED and buzzer). This is not a gas reading.",
+    "emergencySteps": "Emergency steps",
+    "viewAlerts": "View alerts",
+    "sensors": "Sensor readings",
+    "mq6": "MQ-6 LPG",
+    "mq2": "MQ-2 smoke / gas",
+    "temperature": "Temperature",
+    "humidity": "Humidity",
+    "adc": "ADC",
+    "baseline": "Baseline",
+    "threshold": "Threshold",
+    "lastReported": "Last reported value",
+    "sensorFault": "Sensor reading invalid (check wiring)",
+    "dhtFailed": "DHT22 read failed",
+    "indicators": "Hardware indicators",
+    "led": {
+      "green": "Green LED",
+      "blue": "Blue LED",
+      "red": "Red LED"
+    },
+    "ledMeaning": {
+      "green": "System running (not a safety indication)",
+      "blue": "Blinks while an object is detected",
+      "red": "Gas alarm"
+    },
+    "view": {
+      "on": "ON",
+      "off": "OFF",
+      "blinking": "BLINKING",
+      "unknown": "UNKNOWN"
+    },
+    "ir": "IR object sensor",
+    "irDetected": "Object detected",
+    "irClear": "No object",
+    "buzzer": "Buzzer",
+    "buzzerMeaning": "Sounds during a gas alarm",
+    "detection": "Detection",
+    "gasHazard": "Possible LPG / combustible gas hazard",
+    "gas": {
+      "alarm": "Alarm: gas above threshold",
+      "simulated_alarm": "Test mode alarm (simulation)",
+      "elevated": "Elevated: {count} of {required} high readings",
+      "normal": "Below test thresholds",
+      "not_ready": "Not ready: baseline not set",
+      "unavailable": "Unavailable",
+      "experimental_alarm": "Possible gas / smoke hazard — experimental detection"
+    },
+    "fire": "Flame / fire detection",
+    "fireUnavailable": "Unavailable",
+    "fireNote": "No flame sensor is fitted. The IR module detects nearby objects, not flames.",
+    "cooking": "Cooking activity",
+    "experimental": "Experimental",
+    "cook": {
+      "possible": "Possible cooking activity",
+      "presence_only": "Presence near the sensor only",
+      "none": "No indication",
+      "suppressed_by_gas": "Not assessed: gas reading takes priority",
+      "unavailable": "Unavailable"
+    },
+    "cookNote": "Based on IR presence and a temperature rise over the last 5 minutes. MQ-6 and MQ-2 cannot tell leaked LPG from unburned cooking gas, so a gas alarm is always treated as a possible leak.",
+    "charts": "Live graphs",
+    "windowLabel": "Time window",
+    "window1": "1 min",
+    "window5": "5 min",
+    "window15": "15 min",
+    "gasChart": "MQ-6 and MQ-2 (ADC)",
+    "envChart": "Temperature and humidity",
+    "chartEmpty": "No readings in this time window.",
+    "chartNote": "Only received samples are drawn. A break in a line means no data arrived.",
+    "diagnostics": "Sensor diagnostics",
+    "initialization": "Gas sensor initialization",
+    "init": {
+      "ready": "Ready (baseline set)",
+      "calibrating": "Calibrating",
+      "waiting": "Waiting for baseline",
+      "failed": "Calibration failed",
+      "waitingShort": "Baseline not set: press B in clean air"
+    },
+    "highReadings": "High-reading count",
+    "lastValidGas": "Last valid gas reading",
+    "lastValidEnv": "Last valid temperature / humidity",
+    "uptime": "Device uptime",
+    "bootId": "Boot",
+    "simulatedData": "The newest reading was taken during the firmware test mode (simulation).",
+    "fw": {
+      "SIMULATED_GAS_LEAKAGE": "Simulated gas leakage",
+      "GAS_SENSOR_WARNING": "Gas sensor warning",
+      "CALIBRATING": "Calibrating",
+      "CALIBRATION_FAILED": "Calibration failed",
+      "WAITING_FOR_BASELINE": "Waiting for baseline",
+      "BELOW_TEST_THRESHOLDS": "Below test thresholds",
+      "EXPERIMENTAL_ANOMALY": "Experimental anomaly",
+      "EXPERIMENTAL_SELF_TEST": "Experimental self-test (test only)"
+    },
+    "askAdmin": "Ask your household administrator to connect the ESP32 sensor unit from the Dashboard.",
+    "neverBodyAdmin": "The ESP32 is registered and paired, but no reading has arrived yet. Follow the steps below on the laptop connected to it.",
+    "connectSteps": "Connect your ESP32",
+    "expTitle": "Possible gas / smoke hazard — experimental detection",
+    "expBody": "Gas / smoke sensor readings stayed above the experimental levels for 3 readings in a row. This is a provisional indication, not a confirmed LPG leak or fire. Check the kitchen safely and follow the safety steps.",
+    "expShort": "Experimental detection",
+    "expMode": "Experimental detection",
+    "expThresholds": "Experimental trigger levels",
+    "expRecovery": "Recovery levels (alarm clears below)",
+    "expHighReadings": "Experimental high readings",
+    "expTemp": "Temperature support (evidence only)",
+    "expNote": "Provisional thresholds from the recorded datasets. Active after a {warmup} s sensor warm-up. It never clears the calibrated gas alarm and cannot confirm LPG or fire.",
+    "exp": {
+      "off": "Off",
+      "alarm": "Anomaly detected",
+      "watching": "Watching",
+      "warming": "Warming up",
+      "tempYes": "yes",
+      "tempNo": "no"
+    }
+  },
+  "setup": {
+    "title": "Set up your ESP32 sensor unit",
+    "intro": "Connect the kitchen ESP32 to this household in three steps. Only you, as household administrator, can do this; members will see the live readings automatically.",
+    "overviewRegister": "Register",
+    "overviewRegisterBody": "Create this household's device credentials here.",
+    "overviewConfigure": "Configure",
+    "overviewConfigureBody": "Save them on the laptop in .env.device.local.",
+    "overviewConnect": "Connect",
+    "overviewConnectBody": "Upload the sketch and start the USB bridge on COM10.",
+    "name": "Device name",
+    "defaultName": "Kitchen sensor",
+    "register": "Register my ESP32",
+    "registerNote": "This creates a new sensor unit and pairs it to your household straight away. A household can have one physical device.",
+    "registeredTitle": "Device {serial} registered and paired",
+    "onceWarning": "Copy these credentials now. The secret is shown only once and is never stored in readable form. Do not share it or commit it to git.",
+    "envTitle": "Save this as <file></file> in the project folder:",
+    "copy": "Copy",
+    "copied": "Copied to the clipboard",
+    "copyFailed": "Could not copy. Select the text and copy it manually.",
+    "nextTitle": "Then, on the laptop connected to the ESP32",
+    "alreadyPaired": "The device is already paired, so you do not need a pairing code (the bridge's P key).",
+    "saved": "I have saved the credentials",
+    "stepEnv": "Save the credentials as <file></file> inside the <dir></dir> folder.",
+    "stepFlash": "In Arduino IDE open <sketch></sketch>, choose ESP32 Dev Module and port COM10, then Upload.",
+    "stepCloseMonitor": "Close Serial Monitor and Serial Plotter (only one program can use COM10).",
+    "stepBridge": "In a terminal in the project folder run <cmd></cmd> and keep it open.",
+    "stepCalibrate": "After a few minutes of warm-up, in clean air, type <key></key> and press Enter in the bridge window to set the gas baseline.",
+    "haveCode": "Already have a pairing code for a unit? Enter it here.",
+    "lostSecret": "Lost the device secret? Use Replace, then register the ESP32 again to get new credentials."
+  }
+}

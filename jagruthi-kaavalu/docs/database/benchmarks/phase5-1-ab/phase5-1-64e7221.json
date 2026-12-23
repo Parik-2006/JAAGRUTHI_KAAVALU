@@ -1,0 +1,102 @@
+{
+  "generatedAt": "2026-12-08T09:17:30.637Z",
+  "label": "A/B: Phase 5.1 code 64e7221, measured immediately after the control",
+  "commit": null,
+  "node": "v24.20.0",
+  "cpu": "13th Gen Intel(R) Core(TM) i5-1345U",
+  "cores": 12,
+  "memoryGb": 17,
+  "mode": "production build (next start), shared tenancy mode, jk_e2e, 1 synthetic household, 201 incidents (200 resolved + 1 active)",
+  "unit": "milliseconds, wall-clock from the test process (same machine)",
+  "requestsPerEndpoint": 60,
+  "api": {
+    "GET /api/household/status (4 s poll)": {
+      "n": 60,
+      "median": 49.6,
+      "p95": 68.1,
+      "min": 37.1,
+      "max": 95.5
+    },
+    "GET /api/household/alerts (limit 40)": {
+      "n": 60,
+      "median": 51.5,
+      "p95": 67.1,
+      "min": 33.1,
+      "max": 73.5
+    },
+    "GET /api/household/alerts?limit=200": {
+      "n": 60,
+      "median": 57.6,
+      "p95": 74.1,
+      "min": 43.3,
+      "max": 110.1
+    },
+    "GET /api/household/readiness": {
+      "n": 60,
+      "median": 39.1,
+      "p95": 53.4,
+      "min": 27.8,
+      "max": 76.9
+    },
+    "GET /api/alerts/[id] (detail + timeline)": {
+      "n": 60,
+      "median": 46.7,
+      "p95": 61.4,
+      "min": 32.9,
+      "max": 69
+    }
+  },
+  "pages": {
+    "/app (navigation to load event)": {
+      "n": 12,
+      "median": 615,
+      "p95": 818.9,
+      "min": 514.5,
+      "max": 818.9
+    },
+    "/app/alerts (navigation to load event)": {
+      "n": 12,
+      "median": 886.3,
+      "p95": 1009.1,
+      "min": 787.7,
+      "max": 1009.1
+    },
+    "/app/alerts/22dccaae-eff6-4f6e-84e0-4ddeb59dc6e2 (navigation to load event)": {
+      "n": 12,
+      "median": 540.7,
+      "p95": 667.7,
+      "min": 460.6,
+      "max": 667.7
+    },
+    "/app/history?range=month (navigation to load event)": {
+      "n": 12,
+      "median": 1339.7,
+      "p95": 1430.3,
+      "min": 1261.2,
+      "max": 1430.3
+    },
+    "/app/help (navigation to load event)": {
+      "n": 12,
+      "median": 633.9,
+      "p95": 907.6,
+      "min": 600.7,
+      "max": 907.6
+    },
+    "/app/practice (navigation to load event)": {
+      "n": 12,
+      "median": 515.2,
+      "p95": 637.3,
+      "min": 458.9,
+      "max": 637.3
+    },
+    "/app/profile (navigation to load event)": {
+      "n": 12,
+      "median": 599.4,
+      "p95": 670.4,
+      "min": 538.5,
+      "max": 670.4
+    }
+  },
+  "pollRequestsPerPhonePerHour": 900,
+  "note": "Same machine, same session, run back to back, one at a time; compare these two files with each other, not with phase5-household-benchmark.json (recorded earlier the same day under different machine load)."
+}

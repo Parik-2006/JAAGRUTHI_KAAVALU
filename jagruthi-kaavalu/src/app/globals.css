@@ -1,0 +1,297 @@
+@import "tailwindcss";
+/* Only scan application code for class names. Without this, Tailwind's automatic detection
+ * watches docs, firmware, ML data and screenshots too, and every write there triggers a
+ * needless CSS rebuild in `npm run dev`. */
+@source not "../../docs";
+@source not "../../firmware";
+@source not "../../ml";
+@source not "../../supabase";
+@source not "../../tests";
+@source not "../../scripts";
+@import "../styles/tokens.css";
+
+/* Tokens exposed to Tailwind. Names are stable so every page (household, admin, system)
+ * picks up the design system without per-page edits. */
+@theme inline {
+  --color-bg: var(--bg);
+  --color-bg-2: var(--bg-2);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-ink: var(--text);
+  --color-ink-2: var(--text-2);
+  --color-brand: var(--brand);
+  --color-accent: var(--accent);
+  --color-accent-strong: var(--accent-strong);
+  --color-accent-soft: var(--accent-soft);
+  --color-gold: var(--gold);
+  --color-gold-soft: var(--gold-soft);
+  --color-gold-text: var(--gold-text);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-danger: var(--danger);
+  --color-danger-strong: var(--danger-strong);
+  --color-danger-soft: var(--danger-soft);
+  --color-info: var(--info);
+  --color-info-soft: var(--info-soft);
+  --color-line: var(--border);
+  --color-line-strong: var(--border-strong);
+  --radius-card: var(--radius-lg);
+  --radius-panel: var(--radius-xl);
+  --radius-control: var(--radius);
+  --shadow-card: var(--shadow);
+  --shadow-raised: var(--shadow-lg);
+  --font-sans: var(--font-sans);
+}
+
+/* Base and component styles live in cascade layers so Tailwind utilities (e.g. md:static,
+ * min-h-14) can override them, as Tailwind v4 expects. */
+@layer base {
+/* ---------- Base ---------- */
+html { background: var(--bg); color: var(--text); -webkit-text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; }
+body { font-family: var(--font-sans); line-height: 1.55; min-height: 100dvh; text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; }
+html[lang="kn"] body, html[lang="hi"] body { line-height: 1.7; }
+html.large-text { font-size: 118%; }
+h1, h2, h3 { text-wrap: balance; }
+html[lang="en"] h1, html[lang="en"] .heading { letter-spacing: -0.015em; }
+p { text-wrap: pretty; }
+::selection { background: var(--accent-soft); color: var(--accent-strong); }
+
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+  /* Keyboard focus only: a tap or click never leaves a ring behind. */
+  :focus:not(:focus-visible) { outline: none; }
+
+  /* Thin, theme-coloured scrollbars where the platform shows classic (desktop) scrollbars. */
+  html { scrollbar-color: color-mix(in srgb, var(--text-2) 45%, transparent) transparent; }
+  .scroll-x { overflow-x: auto; scrollbar-width: thin; -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; }
+
+}
+
+@layer components {
+/* ---------- Surfaces ---------- */
+.card { background: var(--bg-2); border: 1px solid var(--border); border-radius: var(--radius-lg); box-shadow: var(--shadow); }
+.card-flat { background: var(--bg-2); border: 1px solid var(--border); border-radius: var(--radius-lg); }
+.card-link { transition: border-color var(--dur) var(--ease-out), box-shadow var(--dur) var(--ease-out), transform var(--dur-fast) var(--ease-out); }
+.card-link:hover { border-color: color-mix(in srgb, var(--accent) 45%, var(--border)); box-shadow: var(--shadow-lg); }
+.card-link:active { transform: scale(0.99); }
+.panel-muted { background: var(--surface); border-radius: var(--radius-lg); }
+
+/* Small square that holds an icon next to a title */
+.icon-tile { display: inline-flex; flex-shrink: 0; align-items: center; justify-content: center; width: 2.5rem; height: 2.5rem;
+  border-radius: 12px; background: var(--accent-soft); color: var(--accent); }
+.icon-tile-lg { width: 3rem; height: 3rem; border-radius: 14px; }
+
+.eyebrow { font-size: var(--text-sm); font-weight: 600; color: var(--text-2); }
+.section-title { font-size: var(--text-lg); font-weight: 700; line-height: 1.3; }
+.gold-rule { height: 2px; width: 2.5rem; border-radius: 2px; background: var(--gold); }
+
+/* ---------- Buttons ---------- */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: var(--control-h); padding: 0 1.15rem;
+  border-radius: var(--radius); font-weight: 600; line-height: 1.25; text-align: center; border: 1px solid transparent; user-select: none;
+  transition: background-color var(--dur-fast) var(--ease-out), border-color var(--dur-fast) var(--ease-out), color var(--dur-fast), transform var(--dur-fast) var(--ease-out), box-shadow var(--dur-fast); }
+.btn:active:not(:disabled) { transform: scale(.98); }
+.btn:disabled { opacity: .55; cursor: not-allowed; }
+/* A pressed toggle that cannot be pressed again (e.g. "Seen by you") shows a recorded state, not an
+   unavailable action: keep it fully legible. */
+.btn[aria-pressed="true"]:disabled { opacity: 1; cursor: default; }
+.btn-primary { background: var(--accent); color: var(--text-on-accent); box-shadow: var(--shadow-sm); }
+.btn-primary:hover:not(:disabled) { background: var(--accent-strong); }
+.btn-secondary { background: var(--bg-2); color: var(--text); border-color: var(--border); box-shadow: var(--shadow-sm); }
+.btn-secondary:hover:not(:disabled) { background: var(--surface); border-color: color-mix(in srgb, var(--border-strong) 50%, var(--border)); }
+.btn-soft { background: var(--accent-soft); color: var(--accent-strong); }
+.btn-soft:hover:not(:disabled) { background: color-mix(in srgb, var(--accent-soft) 70%, var(--accent) 12%); }
+.btn-danger { background: var(--danger); color: #fff; box-shadow: var(--shadow-sm); }
+.btn-danger:hover:not(:disabled) { background: var(--danger-strong); }
+.btn-ghost { color: var(--accent); }
+.btn-ghost:hover:not(:disabled) { background: color-mix(in srgb, var(--accent-soft) 70%, transparent); }
+.btn-sm { min-height: var(--control-h-sm); padding: 0 .85rem; font-size: var(--text-sm); border-radius: 12px; }
+.btn-icon { min-height: var(--control-h-sm); min-width: var(--control-h-sm); padding: 0; border-radius: 12px; }
+.btn-block { width: 100%; }
+.btn-lg { min-height: 3.5rem; font-size: var(--text-lg); border-radius: 16px; }
+
+.link { font-weight: 600; color: var(--accent); text-underline-offset: 3px; }
+.link:hover { text-decoration: underline; }
+
+/* ---------- Forms ---------- */
+.input { width: 100%; min-height: var(--control-h); padding: .65rem .95rem; border-radius: var(--radius); border: 1px solid var(--border-strong);
+  background: var(--bg-2); color: var(--text); font-size: 1rem;
+  transition: border-color var(--dur-fast), box-shadow var(--dur-fast); }
+.input::placeholder { color: color-mix(in srgb, var(--text-2) 80%, transparent); }
+.input:hover { border-color: var(--text-2); }
+.input:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 22%, transparent); }
+.input:focus-visible { outline: none; }
+.input[aria-invalid="true"] { border-color: var(--danger); }
+.input[aria-invalid="true"]:focus { box-shadow: 0 0 0 3px color-mix(in srgb, var(--danger) 20%, transparent); }
+select.input { appearance: auto; }
+.label { display: block; font-weight: 600; margin-bottom: .4rem; font-size: .95rem; }
+.muted { color: var(--text-2); }
+
+.notice { display: flex; gap: .65rem; align-items: flex-start; border-radius: var(--radius); padding: .8rem .95rem; font-size: var(--text-sm); }
+.notice-info { background: var(--info-soft); color: var(--info); }
+.notice-ok { background: var(--accent-soft); color: var(--accent-strong); }
+.notice-warn { background: var(--warn-soft); color: var(--warn); }
+.notice-danger { background: var(--danger-soft); color: var(--danger); }
+.notice-muted { background: var(--surface); color: var(--text-2); }
+
+/* ---------- Segmented control (filters, language) ---------- */
+.segmented { display: flex; gap: .25rem; padding: .25rem; border-radius: 16px; background: var(--surface); }
+.segmented > * { flex: 1; min-height: var(--control-h-sm); display: inline-flex; align-items: center; justify-content: center; gap: .35rem;
+  border-radius: 12px; padding: 0 .75rem; font-weight: 600; font-size: var(--text-sm); color: var(--text-2); text-align: center; line-height: 1.2;
+  transition: background-color var(--dur-fast), color var(--dur-fast), box-shadow var(--dur-fast); }
+.segmented > *:hover { color: var(--text); }
+.segmented > [aria-current="true"], .segmented > [aria-current="page"], .segmented > [aria-checked="true"] { background: var(--bg-2); color: var(--accent-strong); box-shadow: var(--shadow-sm); }
+
+/* ---------- App shell ---------- */
+.app-header { position: sticky; top: 0; z-index: var(--z-header); padding-top: var(--safe-top);
+  background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: saturate(1.2) blur(10px); -webkit-backdrop-filter: saturate(1.2) blur(10px);
+  border-bottom: 1px solid color-mix(in srgb, var(--border) 70%, transparent); }
+/* Minimised emergency banner (EmergencyOverlay): it gets its own row instead of covering the header. */
+:root { --alert-banner-h: calc(2.75rem + var(--safe-top)); }
+html[data-alert-banner] body { padding-top: var(--alert-banner-h); }
+html[data-alert-banner] .app-header { top: var(--alert-banner-h); padding-top: 0; }
+.bottom-nav a:focus-visible { outline-offset: -3px; border-radius: 16px; }
+.nav-label { font-size: .7rem; line-height: 1.15; text-wrap: balance; overflow-wrap: anywhere; hyphens: auto; }
+html[lang="kn"] .nav-label, html[lang="hi"] .nav-label { font-size: .66rem; line-height: 1.25; }
+/* six bottom-bar items: a little smaller on the narrowest phones so "Dashboard" fits a ~53 px column */
+@media (max-width: 380px) { .nav-label { font-size: .62rem; } html[lang="kn"] .nav-label, html[lang="hi"] .nav-label { font-size: .6rem; } }
+@media (min-width: 768px) { .nav-label, html[lang="kn"] .nav-label, html[lang="hi"] .nav-label { font-size: .95rem; line-height: 1.3; } }
+.bottom-nav { position: fixed; inset-inline: 0; bottom: 0; z-index: var(--z-nav);
+  padding-bottom: var(--safe-bottom); padding-left: var(--safe-left); padding-right: var(--safe-right);
+  background: color-mix(in srgb, var(--bg-2) 94%, transparent); backdrop-filter: saturate(1.2) blur(12px); -webkit-backdrop-filter: saturate(1.2) blur(12px);
+  border-top: 1px solid var(--border); box-shadow: 0 -8px 24px -18px rgb(38 43 36 / .3); }
+/* Room for the fixed bottom navigation plus the device's gesture area */
+.pb-nav { padding-bottom: calc(var(--nav-h) + var(--safe-bottom) + 1.5rem); }
+@media (min-width: 768px) { .pb-nav { padding-bottom: 2.5rem; } }
+
+/* ---------- Loading, feedback, motion ---------- */
+.skeleton { background: var(--surface); border-radius: 12px; animation: skeleton-pulse 1.4s ease-in-out infinite; }
+@keyframes skeleton-pulse { 50% { opacity: .55; } }
+/* A gentle expanding ring draws the eye to an active emergency without flashing. */
+@keyframes pulse-ring { 0% { box-shadow: 0 0 0 0 rgb(180 35 24 / .38); } 100% { box-shadow: 0 0 0 16px rgb(180 35 24 / 0); } }
+/* Phase 5: no looping animation on emergency elements (no continuous flashing). Kept as a single,
+   short ring for any remaining use; urgency is carried by colour, border, icon and words. */
+.pulse-danger { animation: pulse-ring 2s ease-out 1; }
+@keyframes fade-up { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.fade-up { animation: fade-up var(--dur-slow) var(--ease-out) both; }
+.stagger > * { animation: fade-up var(--dur-slow) var(--ease-out) both; }
+.stagger > *:nth-child(2) { animation-delay: 40ms; }
+.stagger > *:nth-child(3) { animation-delay: 80ms; }
+.stagger > *:nth-child(4) { animation-delay: 120ms; }
+.stagger > *:nth-child(5) { animation-delay: 160ms; }
+.stagger > *:nth-child(n+6) { animation-delay: 200ms; }
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+.fade-in { animation: fade-in var(--dur) var(--ease-out) both; }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; animation-delay: 0ms !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }
+}
+html.reduce-motion *, html.reduce-motion *::before, html.reduce-motion *::after { animation: none !important; transition: none !important; }
+
+/* Collapsible sections (<details>) */
+details > summary { list-style: none; }
+details > summary::-webkit-details-marker { display: none; }
+details[open] .chevron { transform: rotate(180deg); }
+.chevron { transition: transform var(--dur) var(--ease-out); }
+
+/* ---------- Guided tours (driver.js), matched to the design system ---------- */
+.driver-popover.jk-tour { background: var(--bg-2); color: var(--text); border: 1px solid var(--border); border-radius: 20px; box-shadow: var(--shadow-lg);
+  max-width: min(340px, calc(100vw - 24px)); min-width: min(280px, calc(100vw - 24px)); padding: 18px 18px 14px; font-family: var(--font-sans); }
+.driver-popover.jk-tour .driver-popover-title { font-size: 1.1rem; font-weight: 700; line-height: 1.35; color: var(--text); padding-right: 28px; }
+.driver-popover.jk-tour .driver-popover-description { color: var(--text-2); font-size: .95rem; line-height: 1.55; margin-top: 6px; }
+.driver-popover.jk-tour .driver-popover-footer { margin-top: 16px; gap: 8px; flex-wrap: wrap; }
+.driver-popover.jk-tour .driver-popover-navigation-btns { gap: 8px; }
+.driver-popover.jk-tour button { min-height: 44px; border-radius: 12px; padding: 0 1rem; text-shadow: none; font: inherit; font-weight: 600; font-size: .95rem; }
+.driver-popover.jk-tour .driver-popover-next-btn { background: var(--accent); color: #fff; border: 0; }
+.driver-popover.jk-tour .driver-popover-next-btn:hover { background: var(--accent-strong); }
+.driver-popover.jk-tour .driver-popover-prev-btn { background: var(--bg-2); color: var(--text); border: 1px solid var(--border); }
+.driver-popover.jk-tour .driver-popover-close-btn { min-height: 44px; min-width: 44px; padding: 0; color: var(--text-2); top: 4px; right: 4px; font-size: 22px; }
+.driver-popover.jk-tour .driver-popover-progress-text { color: var(--gold-text); font-weight: 600; font-size: .85rem; }
+.driver-popover.jk-tour .driver-popover-arrow-side-left.driver-popover-arrow { border-left-color: var(--bg-2); }
+.driver-popover.jk-tour .driver-popover-arrow-side-right.driver-popover-arrow { border-right-color: var(--bg-2); }
+.driver-popover.jk-tour .driver-popover-arrow-side-top.driver-popover-arrow { border-top-color: var(--bg-2); }
+.driver-popover.jk-tour .driver-popover-arrow-side-bottom.driver-popover-arrow { border-bottom-color: var(--bg-2); }
+
+/* ------------------------------------------------------------------------------------------
+ * Printing.
+ * Household pages: app chrome is hidden and the shell is a single block (see app/layout.tsx).
+ * The household report has a dedicated A4 print document (/print/household-report): on screen
+ * it is shown as a sheet (scaled to fit narrow screens); in print it uses the page itself.
+ * ------------------------------------------------------------------------------------------ */
+.print-preview { background: #E7E1D3; min-height: 100vh; padding: 12px 8px 40px; }
+.print-toolbar { max-width: 794px; margin: 0 auto 12px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.a4-zoom { width: 794px; margin: 0 auto; }
+.a4-sheet { width: 794px; box-sizing: border-box; padding: 53px; background: #fff; box-shadow: 0 1px 3px rgb(0 0 0 / .12), 0 8px 24px rgb(0 0 0 / .08); }
+
+.print-doc { color: #1D221B; font-size: 13px; line-height: 1.45; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.print-doc .muted { color: #4F544B; }
+.print-header { display: flex; gap: 16px; align-items: flex-start; padding-bottom: 10px; border-bottom: 2px solid #1F5A3F; }
+.print-eyebrow { font-size: 11px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: #1F5A3F; }
+.print-title { font-size: 21px; font-weight: 700; line-height: 1.25; overflow-wrap: anywhere; }
+.print-meta { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 16px; margin-top: 6px; font-size: 12px; }
+.print-meta dt { color: #4F544B; display: inline; } .print-meta dt::after { content: ": "; }
+.print-meta dd { display: inline; font-weight: 600; }
+.print-meta-wide { grid-column: 1 / -1; }
+.print-text { font-size: 12.5px; margin: 2px 0; }
+.print-disclaimer { margin-top: 8px; padding: 6px 10px; border: 1px solid #C9A25E; border-left-width: 4px; border-radius: 4px; font-size: 12px; background: #FBF5E8; }
+.print-demo { border-color: #2F5A85; background: #EEF3F8; }
+.print-section { margin-top: 16px; }
+.print-h2 { font-size: 16px; font-weight: 700; color: #1F5A3F; border-bottom: 1px solid #DDD5C5; padding-bottom: 3px; margin-bottom: 8px; break-after: avoid; }
+.print-h3 { font-size: 13.5px; font-weight: 700; margin: 10px 0 4px; break-after: avoid; }
+.print-small { font-size: 11.5px; color: #4F544B; margin: 4px 0; }
+.print-tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-bottom: 8px; }
+.print-tile { border: 1px solid #DDD5C5; border-radius: 6px; padding: 6px 8px; break-inside: avoid; min-width: 0; }
+.print-tile-label { font-size: 11px; color: #4F544B; font-weight: 600; line-height: 1.3; }
+.print-tile-value { font-size: 17px; font-weight: 700; line-height: 1.3; }
+.print-tile-hint { font-size: 10.5px; color: #4F544B; line-height: 1.3; }
+.print-two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; }
+.print-block { break-inside: avoid; }
+.print-kv { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 2px 10px; font-size: 12.5px; }
+.print-kv dt { color: #4F544B; } .print-kv dd { font-weight: 600; overflow-wrap: anywhere; }
+.print-observations { font-size: 12px; display: grid; gap: 4px; }
+.print-flag-attn, .print-flag-info { display: inline-block; font-size: 10px; font-weight: 700; padding: 0 5px; border-radius: 3px; border: 1px solid; }
+.print-flag-attn { color: #8A4F0C; border-color: #8A4F0C; } .print-flag-info { color: #2F5A85; border-color: #2F5A85; }
+.print-figure { break-inside: avoid; margin: 6px 0 8px; }
+.print-charts-two { display: grid; grid-template-columns: 332px 332px; justify-content: space-between; }
+.print-table { width: 100%; border-collapse: collapse; font-size: 12px; margin: 4px 0 8px; }
+.print-table th { text-align: left; font-weight: 700; border-bottom: 1px solid #1D221B; padding: 3px 6px 3px 0; }
+.print-table td { border-bottom: 1px solid #E6E0D3; padding: 3px 6px 3px 0; vertical-align: top; overflow-wrap: anywhere; }
+.print-table .num { text-align: right; }
+.print-table tr { break-inside: avoid; }
+.print-list { list-style: disc; padding-left: 18px; font-size: 12px; display: grid; gap: 2px; }
+.print-footer { margin-top: 12px; padding-top: 6px; border-top: 1px solid #DDD5C5; font-size: 11px; color: #4F544B; }
+
+@media print {
+  @page { size: A4; margin: 14mm; }
+  html, body { background: #fff !important; }
+  /* custom classes below are unlayered and would otherwise beat Tailwind's print:hidden utility */
+  .app-header, aside, nav, .print-toolbar, [data-print-hide], [data-demo-banner] { display: none !important; }
+  main { padding: 0 !important; max-width: none !important; }
+  .card { box-shadow: none !important; }
+  a { text-decoration: none; }
+  /* the A4 document: the page box is the sheet */
+  .print-preview { background: none; padding: 0; min-height: 0; }
+  .a4-zoom { zoom: 1 !important; width: auto; margin: 0; }
+  .a4-sheet { width: auto; padding: 0; box-shadow: none; }
+}
+
+/* Unlayered on purpose: must beat the md:top utility on the sidebar while the emergency banner shows. */
+@media (min-width: 768px) { html[data-alert-banner] .app-aside { top: calc(var(--header-h) + var(--alert-banner-h)); } }
+
+/* ---------- Live hardware dashboard: 3D-styled indicator LEDs ----------
+   data-state = on | off | blinking | unknown (what the device REPORTED; the text label carries the meaning).
+   The blink is a slow, subtle pulse; with reduced motion it stays lit (the global rule above). */
+.led { --led-hi: #E4E0D6; --led-lo: #A9A69C; position: relative; display: inline-block; flex-shrink: 0; width: 2.25rem; height: 2.25rem; border-radius: 9999px;
+  background: radial-gradient(circle at 34% 28%, rgba(255,255,255,.9) 0 8%, rgba(255,255,255,0) 30%),
+              radial-gradient(circle at 50% 62%, var(--led-hi) 0%, var(--led-lo) 70%, color-mix(in srgb, var(--led-lo) 65%, #000) 100%);
+  box-shadow: inset 0 -3px 6px rgba(0,0,0,.28), inset 0 2px 3px rgba(255,255,255,.35), 0 0 0 3px var(--bg-2), 0 0 0 4px var(--border-strong); }
+.led-green { --on-hi: #8AF0A4; --on-lo: #1E8A3C; --glow: rgba(46,180,90,.55); }
+.led-blue  { --on-hi: #9CCBFF; --on-lo: #1E5FBF; --glow: rgba(40,120,230,.55); }
+.led-red   { --on-hi: #FFA197; --on-lo: #C0261A; --glow: rgba(220,50,40,.6); }
+.led[data-state="on"], .led[data-state="blinking"] { --led-hi: var(--on-hi); --led-lo: var(--on-lo);
+  box-shadow: inset 0 -3px 6px rgba(0,0,0,.22), inset 0 2px 3px rgba(255,255,255,.45), 0 0 0 3px var(--bg-2), 0 0 0 4px var(--border-strong), 0 0 16px 4px var(--glow); }
+.led[data-state="off"] { --led-hi: color-mix(in srgb, var(--on-lo) 30%, #DCD7CB); --led-lo: color-mix(in srgb, var(--on-lo) 35%, #5F5E57); }
+.led[data-state="unknown"] { opacity: .65; }
+.led[data-state="unknown"]::after { content: "?"; position: absolute; inset: 0; display: grid; place-items: center; font-weight: 700; font-size: .9rem; color: #4F544B; }
+.led[data-state="blinking"] { animation: led-blink 1.4s ease-in-out infinite; }
+@keyframes led-blink { 0%, 100% { filter: none; } 50% { filter: brightness(.6) saturate(.55); } }

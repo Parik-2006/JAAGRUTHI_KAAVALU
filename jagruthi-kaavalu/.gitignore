@@ -1,0 +1,26 @@
+node_modules/
+.next/
+.next-*/
+out/
+.env
+.env.local
+.env*.local
+*.tsbuildinfo
+next-env.d.ts
+playwright-report/
+test-results/
+coverage/
+ml/.venv/
+ml/artifacts/*.joblib
+ml/data/*.csv
+!ml/data/reference_seed.csv
+exports/
+.data/
+__pycache__/
+.pytest_cache/
+ml/artifacts/results.json
+
+# Phase 4.5 household backups contain private household data: never commit them
+/backups/
+*.dump
+*.dump.manifest.json

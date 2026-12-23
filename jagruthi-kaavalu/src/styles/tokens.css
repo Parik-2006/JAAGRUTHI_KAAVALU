@@ -1,0 +1,96 @@
+/* Jagruthi Kaavalu design tokens — the single source of truth for colour, type, space, radius,
+ * elevation, motion and layering. Components use these through Tailwind theme names
+ * (bg-bg, text-ink, bg-accent …) or the component classes in src/app/globals.css.
+ *
+ * Brand colours sampled from public/branding/logo-original.jpeg:
+ *   shield green #0D4427 · cream #FBE9D5 · cylinder red #B61115 · saffron #E78A11 · slate #2F3D45
+ * Every text colour below meets WCAG 2.2 AA (>= 4.5:1) on --bg, --bg-2 and --surface.
+ * Verify with: python scripts/contrast.py
+ */
+:root {
+  /* Backgrounds and surfaces */
+  --bg: #F5F0E4;            /* app background (cream) */
+  --bg-2: #FFFDF7;          /* cards, sheets, inputs (warm white) */
+  --surface: #EEE8DA;       /* muted fills, segmented controls, secondary panels */
+  --surface-2: #E6DECC;     /* pressed / hover state of muted fills */
+
+  /* Text */
+  --text: #262B24;          /* primary text        12.7:1 on bg */
+  --text-2: #5A5E55;        /* secondary text       5.8:1 on bg */
+  --text-on-accent: #FFFFFF;
+
+  /* Brand */
+  --brand: #0D4427;         /* deep shield green from the logo (headers, hover of primary) */
+  --accent: #1F5A3F;        /* primary actions        7.1:1 on bg, white text 8.1:1 */
+  --accent-strong: #0D4427;
+  --accent-soft: #E0EBDF;
+  --gold: #BE944D;          /* decorative only (rules, dots, borders) — never text */
+  --gold-soft: #F3E7CF;
+  --gold-text: #7A5A1F;     /* gold-toned text when needed  5.6:1 on bg */
+
+  /* Semantic status */
+  --danger: #B42318;        /* emergency and destructive actions only */
+  --danger-strong: #8F1B12;
+  --danger-soft: #FBE4E0;
+  --warn: #8A4F0C;          /* amber, adjusted from #A66A24 to reach AA on cream */
+  --warn-soft: #F7E8D0;
+  --info: #2F5A85;
+  --info-soft: #E1E9F2;
+  --ok: var(--accent);
+  --ok-soft: var(--accent-soft);
+
+  /* Lines */
+  --border: #DDD5C5;        /* card hairlines (decorative) */
+  --border-strong: #8C826F; /* form-control boundaries, >= 3:1 against bg-2 (WCAG 1.4.11) */
+  --focus: #1F5A3F;          /* focus ring: brand green, 7:1 on cream; 2px ring + offset */
+
+  /* Typography (rem so the "larger text" preference scales everything) */
+  --font-sans: "Noto Sans", "Noto Sans Kannada", "Noto Sans Devanagari", system-ui, sans-serif;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.3125rem;
+  --text-2xl: 1.625rem;
+  --text-3xl: 2rem;
+
+  /* Radius */
+  --radius-sm: 10px;
+  --radius: 14px;           /* controls */
+  --radius-lg: 20px;        /* cards */
+  --radius-xl: 28px;        /* hero panels, sheets */
+
+  /* Elevation: soft, warm-tinted, never heavy */
+  --shadow-sm: 0 1px 2px rgb(38 43 36 / 0.06);
+  --shadow: 0 1px 2px rgb(38 43 36 / 0.05), 0 8px 24px -12px rgb(38 43 36 / 0.14);
+  --shadow-lg: 0 2px 6px rgb(38 43 36 / 0.06), 0 24px 48px -20px rgb(38 43 36 / 0.25);
+
+  /* Component sizes */
+  --control-h: 3rem;        /* 48px buttons and inputs */
+  --control-h-sm: 2.75rem;  /* 44px minimum touch target */
+  --header-h: 3.75rem;
+  --nav-h: 4.25rem;
+  --page-max: 42rem;        /* household pages: readable column */
+  --page-max-wide: 72rem;   /* admin consoles */
+
+  /* Safe areas (notches, rounded corners, gesture bars) */
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+
+  /* Motion */
+  --dur-fast: 120ms;
+  --dur: 200ms;
+  --dur-slow: 320ms;
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  /* Layers */
+  --z-nav: 30;
+  --z-header: 30;
+  --z-banner: 40;           /* sticky emergency banner */
+  --z-overlay: 50;          /* emergency overlay, dialogs */
+  --z-toast: 60;
+
+  /* Breakpoints (Tailwind defaults, listed for reference): sm 640 · md 768 · lg 1024 · xl 1280 */
+}

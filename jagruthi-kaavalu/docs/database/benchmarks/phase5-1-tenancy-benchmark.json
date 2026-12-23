@@ -1,0 +1,267 @@
+{
+  "environment": {
+    "node": "v24.20.0",
+    "os": "Windows_NT 10.0.26300",
+    "cpu": "13th Gen Intel(R) Core(TM) i5-1345U",
+    "cores": 12,
+    "memoryGB": 16.7,
+    "freeMemoryGB": 3.9,
+    "postgres": "PostgreSQL 16.16",
+    "maxConnections": 100,
+    "sharedBuffers": "128MB",
+    "measuredAt": "2026-12-08T14:57:23.952Z",
+    "poolLimits": {
+      "perTenant": 2,
+      "maxPools": 16,
+      "globalMax": 20,
+      "idleMs": 60000,
+      "acquireTimeoutMs": 5000,
+      "statementTimeoutMs": 15000,
+      "failureBackoffMs": 2000
+    }
+  },
+  "A": {
+    "provisioningMs": 4080,
+    "emptyHouseholdDatabaseMB": 9.3,
+    "readings": 34560,
+    "householdStatus": {
+      "coldPoolFirstCallMs": 418,
+      "warm": {
+        "n": 30,
+        "median": 67.5,
+        "p95": 102.5,
+        "min": 53.6,
+        "max": 115.5
+      }
+    },
+    "routedSelect1Warm": {
+      "n": 50,
+      "median": 2.7,
+      "p95": 4.9,
+      "min": 1.3,
+      "max": 7
+    },
+    "controlPlaneSelect1Warm": {
+      "n": 50,
+      "median": 1,
+      "p95": 1.7,
+      "min": 0.4,
+      "max": 3.3
+    },
+    "coldPoolAcquisitionSelect1": {
+      "n": 10,
+      "median": 94.4,
+      "p95": null,
+      "min": 83.7,
+      "max": 163.2
+    },
+    "analytics24h": {
+      "n": 10,
+      "median": 272.7,
+      "p95": null,
+      "min": 182.2,
+      "max": 399.1
+    }
+  },
+  "B": {
+    "readings": 1036800,
+    "seedMs": 155494,
+    "rollup": {
+      "ms": 9757,
+      "hours": 720,
+      "batches": 4,
+      "readingsPerSecond": 106267
+    },
+    "analytics7d": {
+      "hybrid": {
+        "n": 5,
+        "median": 38.6,
+        "p95": null,
+        "min": 33.6,
+        "max": 620.7
+      },
+      "raw": {
+        "n": 3,
+        "median": 1132.4,
+        "p95": null,
+        "min": 1098.8,
+        "max": 1292.6
+      }
+    },
+    "analytics30d": {
+      "hybrid": {
+        "n": 5,
+        "median": 56.9,
+        "p95": null,
+        "min": 56.4,
+        "max": 104.2
+      },
+      "raw": {
+        "failed": true,
+        "error": "QUEUE_TIMEOUT"
+      }
+    },
+    "databaseMB": 363.25,
+    "rawMB": 353.23,
+    "hourlyMB": 0.35,
+    "phase4Reference": "Phase 4 report (same machine, shared mode, 1,036,800 readings): 30-day 8,438 ms raw -> 68 ms hybrid; 7-day 1,630 ms -> 50 ms (medians)"
+  },
+  "C": {
+    "tenants": 25,
+    "ready": 25,
+    "provisioningPerHouseholdMs": {
+      "n": 27,
+      "median": 2818.7,
+      "p95": 3365.7,
+      "min": 512.5,
+      "max": 3479.9
+    },
+    "queueTotalMs": 67107,
+    "householdDatabasesTotalMB": 685.41,
+    "concurrentAnalytics24h": {
+      "households": 25,
+      "wallMs": 2355,
+      "failed": 0,
+      "rejections": []
+    },
+    "concurrentStatus": {
+      "wallMs": 614,
+      "failed": 0
+    },
+    "peakHouseholdConnections": 32,
+    "poolStatsAfter": {
+      "cachedPools": 16,
+      "evictions": 59,
+      "saturationEvents": 0
+    },
+    "cachedPoolsAfterIdleEviction": 0,
+    "failureIsolation": {
+      "unreachable": 1,
+      "others": 24,
+      "othersSucceeded": 23,
+      "unreachableFailed": false,
+      "failFastWhileBackingOffMs": {
+        "n": 5,
+        "median": 4.5,
+        "p95": null,
+        "min": 4.4,
+        "max": 6
+      }
+    }
+  },
+  "D": {
+    "households": 27,
+    "rollupAndSyncPassMs": 3330,
+    "syncOnlyPassMs": 2358,
+    "perHouseholdSyncMs": 87,
+    "failures": 0,
+    "duplicateSync": {
+      "before": {
+        "n": 1344,
+        "r": "1287360"
+      },
+      "after": {
+        "n": 1344,
+        "r": "1287360"
+      },
+      "identical": true
+    },
+    "dashboard": {
+      "overview": {
+        "n": 10,
+        "median": 2.6,
+        "p95": null,
+        "min": 1.9,
+        "max": 28.5
+      },
+      "deviceHours7d": {
+        "n": 10,
+        "median": 13,
+        "p95": null,
+        "min": 9.8,
+        "max": 49.8
+      },
+      "infrastructure": {
+        "n": 10,
+        "median": 2.8,
+        "p95": null,
+        "min": 2.5,
+        "max": 4.1
+      },
+      "researchSummary30d": {
+        "n": 5,
+        "median": 4.2,
+        "p95": null,
+        "min": 3,
+        "max": 17
+      }
+    },
+    "staleRecovery": {
+      "before": {
+        "fresh": 26,
+        "stale": 1,
+        "missing": 0,
+        "lastSyncedAt": "2026-12-09T00:08:23.607094+05:30",
+        "oldestSyncedAt": "2026-12-08T21:08:23.62961+05:30"
+      },
+      "after": {
+        "fresh": 27,
+        "stale": 0,
+        "missing": 0,
+        "lastSyncedAt": "2026-12-09T00:08:23.880887+05:30",
+        "oldestSyncedAt": "2026-12-09T00:08:21.911702+05:30"
+      },
+      "ms": 244
+    },
+    "workerRssDeltaMB": 36.68,
+    "processRssMB": 134.42
+  },
+  "E": {
+    "rollupThroughput": {
+      "ms": 9757,
+      "hours": 720,
+      "batches": 4,
+      "readingsPerSecond": 106267
+    },
+    "backfillDryRun7dMs": 9,
+    "backfill": {
+      "windowFrom": null,
+      "windowTo": null,
+      "hours": 0,
+      "done": true
+    },
+    "retentionDryRun7d": {
+      "timing": {
+        "n": 3,
+        "median": 8285.6,
+        "p95": null,
+        "min": 8204.7,
+        "max": 8394.6
+      },
+      "result": {
+        "eligible": 800852,
+        "deleted": 0,
+        "blockedUnsummarised": 0,
+        "cutoff": "2026-12-01T18:38:49.085Z",
+        "executed": false
+      }
+    },
+    "schemaMigrationCheckPerHousehold": {
+      "n": 27,
+      "median": 57.9,
+      "p95": 71.4,
+      "min": 52.4,
+      "max": 117.1
+    },
+    "provisioningQueue": {
+      "jobs": 27,
+      "perJob": {
+        "n": 27,
+        "median": 2818.7,
+        "p95": 3365.7,
+        "min": 512.5,
+        "max": 3479.9
+      }
+    }
+  }
+}

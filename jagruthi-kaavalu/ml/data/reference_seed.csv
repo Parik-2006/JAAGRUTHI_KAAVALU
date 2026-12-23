@@ -1,0 +1,7 @@
+# Recorded reference values from earlier ESP32 testing (summary statistics, not a time series).
+# Raw 12-bit ADC counts, not PPM. Thresholds are experimental. Source: project brief section 4.
+sensor,baseline_adc,experimental_threshold_adc,latest_adc,observed_min_adc,observed_max_adc
+MQ-6,239,339,237,222,247
+MQ-2,775,1007,747,746,791
+DHT22_temperature_celsius,,,27.10,,
+DHT22_humidity_percent,,,44.60,,
