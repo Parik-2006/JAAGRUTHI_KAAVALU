@@ -1,0 +1,16 @@
+uptime_ms,sample_uptime_ms,mq6_adc,mq2_adc,temperature_c,humidity_pct,ir_object,calibration_state,environment_label
+1015822,1015133,451,1266,28.0,43.1,true,calibrated,ir_hand_experiment
+1016072,1015133,451,1266,28.0,43.1,false,calibrated,ir_hand_experiment
+1016759,1015133,451,1266,28.0,43.1,true,calibrated,ir_hand_experiment
+1020748,1020133,422,1277,27.8,43.1,false,calibrated,ir_hand_experiment
+1032883,1032633,485,1303,27.9,43.2,false,calibrating,ir_hand_experiment
+1034549,1032633,485,1303,27.9,43.2,false,calibrating,ir_hand_experiment
+1034799,1032633,485,1303,27.9,43.2,true,calibrating,ir_hand_experiment
+1108048,1107633,479,1284,28.1,44.8,true,calibrated,ir_hand_experiment
+1108298,1107633,479,1284,28.1,44.8,true,calibrated,ir_hand_experiment
+1108548,1107633,479,1284,28.1,44.8,false,calibrated,ir_hand_experiment
+1108798,1107633,479,1284,28.1,44.8,false,calibrated,ir_hand_experiment
+1123211,1122633,464,1245,28.1,44.7,true,calibrated,ir_hand_experiment
+1123461,1122633,464,1245,28.1,44.7,false,calibrated,ir_hand_experiment
+1123711,1122633,464,1245,28.1,44.7,true,calibrated,ir_hand_experiment
+1134624,1132633,445,1338,28.4,44.7,false,calibrated,ir_hand_experiment
